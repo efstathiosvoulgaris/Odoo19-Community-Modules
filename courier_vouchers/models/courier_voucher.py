@@ -102,20 +102,22 @@ class CourierVoucher(models.Model):
             impl = getattr(voucher.account_id, f'_{voucher.courier}_tracking_url', None)
             voucher.tracking_url = impl(voucher.name) if impl and voucher.name else False
 
-    @api.onchange('partner_id')
-    def _onchange_partner_id(self):
-        p = self.partner_id
-        if not p:
-            return
+    @api.model
+    def _recipient_vals(self, p):
         street, number = _split_street(p)
-        self.update({
+        return {
             'recipient_name': p.name,
             'recipient_company': p.parent_id.name if p.parent_id else False,
             'street': street, 'street_number': number,
             'zip': p.zip, 'city': p.city,
             'phone': p.phone, 'mobile': getattr(p, 'mobile', False) or p.phone,
             'email': p.email,
-        })
+        }
+
+    @api.onchange('partner_id')
+    def _onchange_partner_id(self):
+        if self.partner_id:
+            self.update(self._recipient_vals(self.partner_id))
 
     @api.onchange('account_id')
     def _onchange_account_id(self):

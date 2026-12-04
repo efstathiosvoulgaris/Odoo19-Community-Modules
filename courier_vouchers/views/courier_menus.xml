@@ -14,4 +14,6 @@
               action="action_courier_settings" groups="base.group_system" sequence="1"/>
     <menuitem id="menu_courier_account" name="Λογαριασμοί Courier" parent="menu_courier_config"
               action="action_courier_account" sequence="10"/>
+    <menuitem id="menu_courier_delivery_carrier" name="Τρόποι Αποστολής" parent="menu_courier_config"
+              action="action_courier_delivery_carrier" sequence="20"/>
 </odoo>

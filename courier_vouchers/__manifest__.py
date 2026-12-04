@@ -1,6 +1,6 @@
 {
     'name': 'Courier Vouchers',
-    'version': '1.4',
+    'version': '1.5',
     'category': 'Inventory/Delivery',
     'summary': 'Courier vouchers from delivery orders or standalone',
     'description': (
@@ -11,6 +11,12 @@
         '\n'
         'Changelog\n'
         '---------\n'
+        '1.5 — Τρόπος Αποστολής «Courier» του Odoo, δεμένος σε λογαριασμό courier:\n'
+        'τιμή στην παραγγελία και στο checkout (σταθερή ή κανόνες), voucher στην\n'
+        'επικύρωση της παράδοσης (ένα ανά παράδοση), ετικέτα στο chatter, ακύρωση,\n'
+        'σύνδεσμος παρακολούθησης, αντικαταβολή από την πληρωμή «Cash On Delivery»,\n'
+        'επιλογή locker BOX NOW στο checkout. Μενού Διαμόρφωση → Τρόποι Αποστολής.\n'
+        '\n'
         '1.4 — Γενική Ταχυδρομική (Web API V2, SOAP): δημιουργία, εκτύπωση A4\n'
         '(Flyer), ακύρωση, «Οριστικοποίηση Ημέρας» (ClosePendingJobsByDate από\n'
         'την τελευταία οριστικοποίηση), παρακολούθηση, αντικαταβολή (ΑΜ),\n'
@@ -55,6 +61,7 @@
         'views/stock_picking_views.xml',
         'views/sale_order_views.xml',
         'views/res_config_settings_views.xml',
+        'views/delivery_carrier_views.xml',
         'views/courier_menus.xml',
         'views/courier_boxnow_views.xml',
         'views/courier_geniki_views.xml',
