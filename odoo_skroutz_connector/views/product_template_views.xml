@@ -27,6 +27,7 @@
                         <group>
                             <field name="skroutz_outlet"/>
                             <field name="skroutz_shipping_cost"/>
+                            <field name="skroutz_no_markup"/>
                         </group>
                     </group>
                     <div class="alert alert-info" role="alert">

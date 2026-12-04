@@ -1,12 +1,15 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Skroutz Connector',
-    'version': '1.11',
+    'version': '1.12',
     'category': 'eCommerce',
     'summary': 'Skroutz XML feed, order webhook and order management API',
     'description': (
         'Changelog\n'
         '---------\n'
+        '* 1.12 — Feed price markup (% or fixed amount, VAT included) in Settings >\n'
+        '        Skroutz. Excluded: products with "No Markup (Skroutz)" ticked and\n'
+        '        products in the excluded categories (subcategories included).\n'
         '* 1.11 — Category is "parent > category" and a missing brand is "N/A",\n'
         '        exactly as the v13 feed sent them, so Skroutz keeps its mappings.\n'
         '* 1.10 — Feed price honours price-included taxes (was list_price x 1.24,\n'

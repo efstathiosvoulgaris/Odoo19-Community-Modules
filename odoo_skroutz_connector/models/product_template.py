@@ -48,6 +48,11 @@ class ProductTemplate(models.Model):
         help='Comma-separated list of available sizes, e.g. "S,M,L,XL" or "38,39,40". '
              'Required for fashion and footwear categories.',
     )
+    skroutz_no_markup = fields.Boolean(
+        string='No Markup (Skroutz)',
+        help='Send this product at its normal price, without the feed markup '
+             'set in Settings > Skroutz.',
+    )
     # --- Computed helpers ---
 
     skroutz_category_path = fields.Char(

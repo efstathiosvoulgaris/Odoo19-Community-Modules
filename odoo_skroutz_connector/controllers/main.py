@@ -17,7 +17,17 @@ _FEED_CACHE = {}
 FEED_CACHE_SECONDS = 15 * 60
 
 
-def _build_product_element(product, default_avail, in_stock_avail):
+def _feed_price(product, markup):
+    """Skroutz price with VAT plus the feed markup, unless the product or its
+    category is excluded. markup = (type, value, excluded category ids)."""
+    price = product._get_skroutz_price_with_vat()
+    mtype, value, excluded = markup
+    if not value or product.skroutz_no_markup or product.categ_id.id in excluded:
+        return price
+    return price * (1 + value / 100) if mtype == 'percent' else price + value
+
+
+def _build_product_element(product, default_avail, in_stock_avail, markup):
     """Build a <product> XML element for a product.template record."""
     p = Element('product')
 
@@ -35,7 +45,7 @@ def _build_product_element(product, default_avail, in_stock_avail):
         add('additionalimage', img_url)
 
     add('category', product.skroutz_category_path)
-    add('price_with_vat', f"{product._get_skroutz_price_with_vat():.2f}")
+    add('price_with_vat', f"{_feed_price(product, markup):.2f}")
     add('vat', f"{product._get_skroutz_vat_rate():.2f}")
     add('availability', product._get_skroutz_availability(default_avail, in_stock_avail))
 
@@ -67,7 +77,7 @@ def _build_product_element(product, default_avail, in_stock_avail):
     return p
 
 
-def _generate_xml(products, default_avail, in_stock_avail):
+def _generate_xml(products, default_avail, in_stock_avail, markup):
     """Generate the full Skroutz XML feed string."""
     root = Element('mywebstore')
     created = SubElement(root, 'created_at')
@@ -76,7 +86,7 @@ def _generate_xml(products, default_avail, in_stock_avail):
 
     for product in products:
         try:
-            products_el.append(_build_product_element(product, default_avail, in_stock_avail))
+            products_el.append(_build_product_element(product, default_avail, in_stock_avail, markup))
         except Exception as e:
             _logger.warning("Skroutz feed: skipping product %s (%s): %s",
                             product.id, product.name, e)
@@ -86,6 +96,22 @@ def _generate_xml(products, default_avail, in_stock_avail):
 
 
 class SkroutzFeedController(Controller):
+
+    @staticmethod
+    def _get_markup(config):
+        """(type, value, frozenset of excluded category ids incl. subcategories)."""
+        mtype = config.get_param('skroutz.markup_type', 'percent')
+        try:
+            value = float(config.get_param('skroutz.markup_value') or 0)
+        except ValueError:
+            value = 0.0
+        excluded = frozenset()
+        raw = config.get_param('skroutz.markup_excluded_categ_ids', '')
+        Category = request.env['product.category'].sudo()
+        categs = Category.browse(int(i) for i in raw.split(',') if i.strip().isdigit()).exists()
+        if value and categs:
+            excluded = frozenset(Category.search([('id', 'child_of', categs.ids)]).ids)
+        return mtype, value, excluded
 
     @route('/skroutz/feed', type='http', auth='public', csrf=False, sitemap=False)
     def skroutz_feed(self, token=None, download=None, **kwargs):
@@ -105,11 +131,13 @@ class SkroutzFeedController(Controller):
 
         default_avail = config.get_param('skroutz.default_availability', 'Delivery 1 to 3 days')
         in_stock_avail = config.get_param('skroutz.in_stock_availability', 'In stock')
-        key = (request.env.cr.dbname, include_zero, default_avail, in_stock_avail)
+        markup = self._get_markup(config)
+        # Markup is in the key so a settings change shows up at once, not after 15 min.
+        key = (request.env.cr.dbname, include_zero, default_avail, in_stock_avail, markup)
         built_at, xml_content = _FEED_CACHE.get(key, (0, None))
         if xml_content is None or time.monotonic() - built_at > FEED_CACHE_SECONDS:
             products = request.env['product.template'].sudo().search(domain, order='id')
-            xml_content = _generate_xml(products, default_avail, in_stock_avail)
+            xml_content = _generate_xml(products, default_avail, in_stock_avail, markup)
             _FEED_CACHE[key] = (time.monotonic(), xml_content)
 
         headers = {

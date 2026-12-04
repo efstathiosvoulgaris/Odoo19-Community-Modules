@@ -39,6 +39,18 @@
                             <field name="skroutz_include_zero_stock"/>
                         </setting>
 
+                        <setting string="Price Markup" name="skroutz_markup_setting"
+                                 help="Added to every price in the feed (VAT included). 0 = no markup. Exclude single products with the No Markup box on their Skroutz tab.">
+                            <div class="d-flex gap-2">
+                                <field name="skroutz_markup_type"/>
+                                <field name="skroutz_markup_value"/>
+                            </div>
+                            <div class="mt8">
+                                <label for="skroutz_markup_excluded_categ_ids" class="o_light_label"/>
+                                <field name="skroutz_markup_excluded_categ_ids" widget="many2many_tags"/>
+                            </div>
+                        </setting>
+
                     </block>
 
                     <block title="Order Management (API)" name="skroutz_api_block">

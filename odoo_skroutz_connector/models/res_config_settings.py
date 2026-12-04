@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-from odoo import api, fields, models
+from odoo import Command, api, fields, models
 
 
 class ResConfigSettings(models.TransientModel):
@@ -34,6 +34,37 @@ class ResConfigSettings(models.TransientModel):
         string='Feed URL',
         compute='_compute_skroutz_feed_url',
     )
+    skroutz_markup_type = fields.Selection(
+        selection=[('percent', 'Percentage (%)'), ('fixed', 'Fixed amount')],
+        string='Markup Type',
+        config_parameter='skroutz.markup_type',
+        default='percent',
+    )
+    skroutz_markup_value = fields.Float(
+        string='Markup',
+        config_parameter='skroutz.markup_value',
+        help='Added to every feed price (VAT included). 0 = no markup.',
+    )
+    skroutz_markup_excluded_categ_ids = fields.Many2many(
+        'product.category',
+        relation='skroutz_markup_excluded_categ_rel',
+        string='Categories Without Markup',
+        help='Products in these categories (and their subcategories) keep their normal price.',
+    )
+
+    @api.model
+    def get_values(self):
+        res = super().get_values()
+        ids = self.env['ir.config_parameter'].sudo().get_param('skroutz.markup_excluded_categ_ids', '')
+        categs = self.env['product.category'].browse(int(i) for i in ids.split(',') if i).exists()
+        res['skroutz_markup_excluded_categ_ids'] = [Command.set(categs.ids)]
+        return res
+
+    def set_values(self):
+        super().set_values()
+        self.env['ir.config_parameter'].sudo().set_param(
+            'skroutz.markup_excluded_categ_ids',
+            ','.join(map(str, self.skroutz_markup_excluded_categ_ids.ids)))
 
     # ── Order Management (API) ────────────────────────────────────────────────
 
