@@ -237,6 +237,11 @@
                                    invisible="l10n_gr_edi_inv_type not in ['10.1', '10.2']"
                                    required="l10n_gr_edi_inv_type in ['10.1', '10.2']"
                                    readonly="l10n_gr_prov_mark"/>
+                            <field name="l10n_gr_prov_receiving_purpose_title"
+                                   class="border rounded bg-light px-2"
+                                   invisible="l10n_gr_edi_inv_type not in ['10.1', '10.2'] or l10n_gr_prov_receiving_purpose != '7'"
+                                   required="l10n_gr_edi_inv_type in ['10.1', '10.2'] and l10n_gr_prov_receiving_purpose == '7'"
+                                   readonly="l10n_gr_prov_mark"/>
                         </group>
                     </group>
                 </page>

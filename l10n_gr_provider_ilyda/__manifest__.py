@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Greece - E-Invoicing Provider: ILYDA',
-    'version': '2.12',
+    'version': '2.13',
     'category': 'Accounting/Localizations',
     'summary': 'ILYDA (vs.gr) driver for the Greek e-invoicing provider base',
     'description': (
@@ -15,6 +15,9 @@
         '\n'
         'Changelog\n'
         '---------\n'
+        '2.13 — Δελτίο Ποσοτικής Παραλαβής: με σκοπό 7 (λοιπές περιπτώσεις)\n'
+        'στέλνεται και ο τίτλος (otherReceivingNotePurposeTitle, myDATA 2.0.2).\n'
+        '\n'
         '2.12 — Άρνηση της κλήσης (π.χ. λάθος κωδικός) δείχνει τον κωδικό\n'
         'και την αιτία της ILYDA αντί για «No marking returned».\n'
         '\n'

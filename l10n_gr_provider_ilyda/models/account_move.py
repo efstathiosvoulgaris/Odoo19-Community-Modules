@@ -1292,6 +1292,9 @@ class AccountMove(models.Model):
             # (the aade-prefixed name is rejected as unknown by ILYDA).
             aade_data['receivingNotePurpose'] = int(
                 self.l10n_gr_prov_receiving_purpose or '1')
+            if self.l10n_gr_prov_receiving_purpose == '7':
+                aade_data['otherReceivingNotePurposeTitle'] = (
+                    self.l10n_gr_prov_receiving_purpose_title)
         elif is_dispatch_type or is_delivery_note:
             if is_delivery_note:
                 aade_data['isDeliveryNote'] = True

@@ -85,7 +85,7 @@
             <field name="l10n_gr_prov_state" position="after">
                 <field name="l10n_gr_prov_delivery_status" optional="hide" widget="badge"
                        decoration-success="l10n_gr_prov_delivery_status == 'Completed'"
-                       decoration-info="l10n_gr_prov_delivery_status in ('Registered', 'InTransit')"
+                       decoration-info="l10n_gr_prov_delivery_status in ('Registered', 'InTransit', 'InTransit (Return)')"
                        decoration-warning="l10n_gr_prov_delivery_status == 'DeliveredByCarrier'"
                        decoration-danger="l10n_gr_prov_delivery_status in ('Rejected', 'FailedDelivery')"/>
             </field>

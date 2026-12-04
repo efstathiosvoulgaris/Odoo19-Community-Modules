@@ -32,8 +32,9 @@ DELIVERY_STATES = [
     ('Rejected',           'Απορρίφθηκε'),
     ('Cancelled',          'Ακυρωμένο'),
     ('FailedDelivery',     'Αποτυχία Παράδοσης'),
+    ('InTransit (Return)', 'Σε Επιστροφή'),  # myDATA 2.0.2, status 9
 ]
-DELIVERY_STATES_OPEN = ('Registered', 'InTransit', 'DeliveredByCarrier')
+DELIVERY_STATES_OPEN = ('Registered', 'InTransit', 'DeliveredByCarrier', 'InTransit (Return)')
 
 
 def _aade_dispatch_request(company, endpoint, xml_body=None, params=None, method='POST'):
@@ -160,13 +161,30 @@ class AccountMove(models.Model):
         ],
         string='Αιτία Αντίστροφης Διακίνησης', copy=False,
         help='Αιτία έκδοσης αντίστροφης διακίνησης (§8.21). Μόνο για τύπο 9.3.')
-    # Δελτίο Ποσοτικής Παραλαβής (10.1/10.2). AADE code — not enumerated in the
-    # provided ILYDA/myDATA v2.0.1 docs, so kept as a free numeric code.
-    # ponytail: Char not Selection — no sourced enum to model; user sets the code.
-    l10n_gr_prov_receiving_purpose = fields.Char(
-        string='Σκοπός Παραλαβής', size=2, copy=False, default='1',
-        help='Κωδικός σκοπού ποσοτικής παραλαβής (receivingNotePurpose). '
+    # Δελτίο Ποσοτικής Παραλαβής (10.1/10.2): myDATA 2.0.2 ERP doc, table 8.24.
+    # Code 5 is accepted by AADE for 10.1 only — AADE rejects it otherwise.
+    l10n_gr_prov_receiving_purpose = fields.Selection(
+        [('1', '1 - ΔΠΠ - Μη υπόχρεος έκδοσης'),
+         ('2', '2 - ΔΠΠ - Άρνηση έκδοσης / εκ παραδρομής μη έκδοση'),
+         ('3', '3 - ΔΠΠ - Ενδοκοινοτική απόκτηση'),
+         ('4', '4 - ΔΠΠ - Απόκτηση από τρίτη χώρα'),
+         ('5', '5 - ΔΠΠ - Ποσοτικός έλεγχος (μόνο 10.1)'),
+         ('6', '6 - ΔΠΠ - Μη/μερική παράδοση'),
+         ('7', '7 - ΔΠΠ - Λοιπές περιπτώσεις')],
+        string='Σκοπός Παραλαβής', copy=False, default='1',
+        help='Αιτία έκδοσης δελτίου ποσοτικής παραλαβής (receivingNotePurpose). '
              'Υποχρεωτικό μόνο για τύπους 10.1/10.2.')
+    l10n_gr_prov_receiving_purpose_title = fields.Char(
+        string='Τίτλος Λοιπής Περίπτωσης', size=150, copy=False,
+        help='otherReceivingNotePurposeTitle — υποχρεωτικό όταν ο σκοπός είναι 7.')
+
+    @api.constrains('l10n_gr_prov_receiving_purpose', 'l10n_gr_prov_receiving_purpose_title')
+    def _check_receiving_purpose_title(self):
+        for move in self:
+            if (move.l10n_gr_prov_receiving_purpose == '7'
+                    and move.l10n_gr_edi_inv_type in ('10.1', '10.2')
+                    and not move.l10n_gr_prov_receiving_purpose_title):
+                raise UserError(_('Σκοπός Παραλαβής 7 (λοιπές περιπτώσεις): συμπληρώστε τον τίτλο.'))
 
     @api.depends('journal_id.l10n_gr_edi_inv_type_default',
                  'journal_id.l10n_gr_prov_delivery_note')
@@ -270,6 +288,8 @@ class AccountMove(models.Model):
                     'mark': ev.findtext('mark'),
                     'details': ' | '.join(bits) or False,
                 }))
+            if status and status not in dict(DELIVERY_STATES):
+                _logger.warning('myDATA %s: unknown delivery status %r', move.name, status)
             move.l10n_gr_prov_delivery_event_ids.unlink()
             move.write({
                 'l10n_gr_prov_delivery_status':
