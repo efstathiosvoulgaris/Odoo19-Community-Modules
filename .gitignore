@@ -41,3 +41,6 @@ script_printer/SumatraPDF.exe
 # OS
 .DS_Store
 Thumbs.db
+
+# graphify knowledge graph (local only)
+graphify-out/
