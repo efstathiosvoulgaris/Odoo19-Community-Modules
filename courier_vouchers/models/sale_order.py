@@ -9,3 +9,10 @@ class SaleOrder(models.Model):
         string='Αντικαταβολή', copy=False,
         help='Η παραγγελία πληρώνεται στον courier. Το voucher παίρνει '
              'αυτόματα το σύνολό της ως ποσό αντικαταβολής.')
+
+    def _courier_cod_amount(self, company):
+        """Order total in the currency of the voucher's company."""
+        self.ensure_one()
+        return self.currency_id._convert(
+            self.amount_total, company.currency_id, self.company_id,
+            self.date_order or fields.Date.context_today(self))

@@ -1,6 +1,6 @@
 {
     'name': 'Courier Vouchers',
-    'version': '1.5',
+    'version': '1.6',
     'category': 'Inventory/Delivery',
     'summary': 'Courier vouchers from delivery orders or standalone',
     'description': (
@@ -11,6 +11,11 @@
         '\n'
         'Changelog\n'
         '---------\n'
+        '1.6 — Διορθώσεις: το margin του τρόπου αποστολής δεν μετράει διπλά στην\n'
+        'αποστολή· κανόνες εταιρείας σε λογαριασμούς και vouchers (και έλεγχος\n'
+        'εταιρείας λογαριασμού/παράδοσης)· η αντικαταβολή μετατρέπεται στο νόμισμα\n'
+        'της εταιρείας.\n'
+        '\n'
         '1.5 — Τρόπος Αποστολής «Courier» του Odoo, δεμένος σε λογαριασμό courier:\n'
         'τιμή στην παραγγελία και στο checkout (σταθερή ή κανόνες), voucher στην\n'
         'επικύρωση της παράδοσης (ένα ανά παράδοση), ετικέτα στο chatter, ακύρωση,\n'
@@ -54,6 +59,7 @@
     'depends': ['stock_delivery', 'mail'],
     'data': [
         'security/ir.model.access.csv',
+        'security/courier_security.xml',
         'data/ir_cron.xml',
         'views/courier_account_views.xml',
         'views/courier_acs_views.xml',

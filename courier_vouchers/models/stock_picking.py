@@ -22,7 +22,7 @@ class StockPicking(models.Model):
             'default_reference': self.sale_id.name or self.name,
         }
         if self.sale_id.courier_cod:
-            defaults['default_cod_amount'] = self.sale_id.amount_total
+            defaults['default_cod_amount'] = self.sale_id._courier_cod_amount(self.company_id)
         return defaults
 
     def action_courier_new_voucher(self):

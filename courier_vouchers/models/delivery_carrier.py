@@ -110,7 +110,8 @@ class DeliveryCarrier(models.Model):
         order = picking.sale_id
         if not order:
             return 0.0
-        res = self.rate_shipment(order)
+        # Raw price: core send_to_shipper adds the carrier margin itself.
+        res = self.courier_voucher_rate_shipment(order)
         return res.get('price', 0.0) if res.get('success') else 0.0
 
     def _courier_voucher_for(self, picking):
@@ -123,6 +124,8 @@ class DeliveryCarrier(models.Model):
         account = self.courier_account_id
         if not account:
             raise UserError(_('Ο τρόπος αποστολής «%s» δεν έχει λογαριασμό courier.', self.name))
+        if account.company_id != picking.company_id:
+            raise UserError(_('Ο λογαριασμός «%s» ανήκει σε άλλη εταιρεία από την παράδοση.', account.name))
         order = picking.sale_id
         locker = False
         if account.courier == 'boxnow':
@@ -143,7 +146,7 @@ class DeliveryCarrier(models.Model):
                     partner_id=partner.id,
                     charge_type=account.default_charge_type,
                     weight=max(picking.weight or account.default_weight or 0.0, 0.5),
-                    cod_amount=order.amount_total if cod else 0.0,
+                    cod_amount=order._courier_cod_amount(account.company_id) if cod else 0.0,
                     reference=order.name if order else picking.name)
         if locker:
             vals.update(boxnow_locker_id=locker.id,
