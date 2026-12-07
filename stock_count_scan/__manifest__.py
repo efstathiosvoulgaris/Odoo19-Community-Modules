@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Απογραφή με σκανάρισμα',
-    'version': '1.0',
+    'version': '1.1',
     'category': 'Inventory/Inventory',
     'summary': 'Full stock count with a barcode gun: +1 per scan, accounting date, unscanned items to 0',
     'description': (
@@ -13,6 +13,7 @@
         'moment it was last scanned. Lot/serial products are left to Physical Inventory.\n\n'
         'Changelog\n'
         '---------\n'
+        '* 1.1 — Fix: empty scan screen showed «false τεμ.»; accounting date defaults to today; Greek labels.\n'
         '* 1.0 — First version.'
     ),
     'author': 'Efstathios Voulgaris',

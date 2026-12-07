@@ -15,7 +15,7 @@ class StockCountSession(models.Model):
 
     name = fields.Char('Περιγραφή', required=True, tracking=True,
                        default=lambda self: 'Απογραφή %s' % fields.Date.context_today(self).year)
-    company_id = fields.Many2one('res.company', required=True, default=lambda self: self.env.company)
+    company_id = fields.Many2one('res.company', 'Εταιρεία', required=True, default=lambda self: self.env.company)
     location_id = fields.Many2one(
         'stock.location', 'Θέση', required=True, tracking=True,
         domain="[('usage', '=', 'internal'), ('company_id', 'in', [company_id, False])]",
@@ -23,12 +23,12 @@ class StockCountSession(models.Model):
             [('company_id', '=', self.env.company.id)], limit=1).lot_stock_id,
         help='Μετράμε αυτή τη θέση μαζί με τις υπο-θέσεις της.')
     accounting_date = fields.Date(
-        'Λογιστική ημερομηνία', required=True, tracking=True,
+        'Λογιστική ημερομηνία', required=True, tracking=True, default=fields.Date.context_today,
         help='Οι διορθώσεις της απογραφής καταχωρούνται με αυτή την ημερομηνία (τέλος ημέρας). '
              'Το μέτρημα μπορεί να γίνει και αργότερα με κινήσεις ενδιάμεσα: κάθε είδος '
              'συγκρίνεται με το απόθεμα της στιγμής που σκαναρίστηκε τελευταία φορά.')
     state = fields.Selection([('draft', 'Πρόχειρη'), ('counting', 'Σε μέτρημα'), ('done', 'Ολοκληρώθηκε')],
-                             default='draft', required=True, tracking=True)
+                             string='Κατάσταση', default='draft', required=True, tracking=True)
     line_ids = fields.One2many('stock.count.session.line', 'session_id', 'Μετρήσεις')
     line_count = fields.Integer('Είδη', compute='_compute_totals')
     total_qty = fields.Float('Τεμάχια', compute='_compute_totals')
@@ -104,7 +104,7 @@ class StockCountSession(models.Model):
         return {
             'state': self.state,
             'line_count': count,
-            'total_qty': total,
+            'total_qty': total or 0.0,
             'recent': [{'product': l.product_id.display_name, 'qty': l.qty} for l in recent],
         }
 
@@ -190,7 +190,7 @@ class StockCountSessionLine(models.Model):
     _order = 'counted_at desc'
 
     session_id = fields.Many2one('stock.count.session', required=True, ondelete='cascade', index=True)
-    company_id = fields.Many2one(related='session_id.company_id', store=True)
+    company_id = fields.Many2one(related='session_id.company_id', string='Εταιρεία', store=True)
     product_id = fields.Many2one('product.product', 'Είδος', required=True,
                                  domain=[('is_storable', '=', True), ('tracking', '=', 'none')])
     barcode = fields.Char(related='product_id.barcode')

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Greek Translation Fixes',
-    'version': '1.1',
+    'version': '1.2',
     'category': 'Localization',
     'summary': 'Curated el_GR translation overrides, auto-deployed into core modules via i18n_extra',
     'description': (

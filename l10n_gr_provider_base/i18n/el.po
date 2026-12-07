@@ -1,0 +1,575 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_gr_provider_base
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_1
+msgid "1.1 - Sales Invoice"
+msgstr "1.1 - Τιμολόγιο Πώλησης"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_2
+msgid "1.2 - Sales Invoice/Intra-community Supplies"
+msgstr "1.2 - Τιμολόγιο Πώλησης / Ενδοκοινοτικές Παραδόσεις"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_3
+msgid "1.3 - Sales Invoice/Third Country Supplies"
+msgstr "1.3 - Τιμολόγιο Πώλησης / Παραδόσεις Τρίτων Χωρών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_4
+msgid "1.4 - Sales Invoice/Sale on Behalf of Third Parties"
+msgstr "1.4 - Τιμολόγιο Πώλησης / Πώληση για Λογαριασμό Τρίτων"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_5
+msgid "1.5 - Sales Invoice/Clearance of Sales on Behalf of Third Parties – Fees from Sales on Behalf of Third Parties"
+msgstr "1.5 - Τιμολόγιο Πώλησης / Εκκαθάριση Πωλήσεων Τρίτων – Αμοιβή από Πωλήσεις Τρίτων"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__1_6
+msgid "1.6 - Sales Invoice/Supplemental Accounting Source Document"
+msgstr "1.6 - Τιμολόγιο Πώλησης / Συμπληρωματικό Παραστατικό"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__11_1
+msgid "11.1 - Retail Sales Receipt"
+msgstr "11.1 - ΑΛΠ (Απόδειξη Λιανικής Πώλησης)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__11_2
+msgid "11.2 - Service Rendered Receipt"
+msgstr "11.2 - ΑΠΥ (Απόδειξη Παροχής Υπηρεσιών)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__11_3
+msgid "11.3 - Simplified Invoice"
+msgstr "11.3 - Απλοποιημένο Τιμολόγιο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__11_4
+msgid "11.4 - Retail Sales Credit Note"
+msgstr "11.4 - Πιστωτικό Στοιχείο Λιανικής"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__11_5
+msgid "11.5 - Retail Sales Receipt on Behalf of Third Parties"
+msgstr "11.5 - Απόδειξη Λιανικής Πώλησης για Λογαριασμό Τρίτων"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_1
+msgid "13.1 - Expenses – Domestic/Foreign Retail Transaction Purchases"
+msgstr "13.1 - Έξοδα – Αγορές Λιανικών Συναλλαγών Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_2
+msgid "13.2 - Domestic/Foreign Retail Transaction Provision"
+msgstr "13.2 - Παροχή Λιανικών Συναλλαγών Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_3
+msgid "13.3 - Shared Utility Bills"
+msgstr "13.3 - Κοινόχρηστα"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_30
+msgid "13.30 - Self-Declared Entity Accounting Source Documents (Dynamic)"
+msgstr "13.30 - Παραστατικά Οντότητας ως Αναλυτικό Δελτίο Λογιστικής (Δυναμικό)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_31
+msgid "13.31 - Domestic/Foreign Retail Sales Credit Note"
+msgstr "13.31 - Πιστωτικό Στοιχείο Λιανικής Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__13_4
+msgid "13.4 - Subscriptions"
+msgstr "13.4 - Συνδρομές"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_1
+msgid "14.1 - Invoice/Intra-community Acquisitions"
+msgstr "14.1 - Τιμολόγιο / Ενδοκοινοτικές Αποκτήσεις"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_2
+msgid "14.2 - Invoice/Third Country Acquisitions"
+msgstr "14.2 - Τιμολόγιο / Αποκτήσεις Τρίτων Χωρών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_3
+msgid "14.3 - Invoice/Intra-community Services Receipt"
+msgstr "14.3 - Τιμολόγιο / Ενδοκοινοτική Λήψη Υπηρεσιών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_30
+msgid "14.30 - Self-Declared Entity Accounting Source Documents (Dynamic)"
+msgstr "14.30 - Παραστατικά Οντότητας ως Αναλυτικό Δελτίο Λογιστικής (Δυναμικό)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_31
+msgid "14.31 - Domestic/Foreign Credit Note"
+msgstr "14.31 - Πιστωτικό Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_4
+msgid "14.4 - Invoice/Third Country Services Receipt"
+msgstr "14.4 - Τιμολόγιο / Λήψη Υπηρεσιών Τρίτων Χωρών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__14_5
+msgid "14.5 - EFKA"
+msgstr "14.5 - ΕΦΚΑ"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__15_1
+msgid "15.1 - Contract-Expense"
+msgstr "15.1 - Συμβόλαιο – Έξοδο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__16_1
+msgid "16.1 - Rent-Expense"
+msgstr "16.1 - Ενοίκιο – Έξοδο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_1
+msgid "17.1 - Payroll"
+msgstr "17.1 - Μισθοδοσία"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_2
+msgid "17.2 - Amortisations"
+msgstr "17.2 - Αποσβέσεις"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_3
+msgid "17.3 - Other Income Adjustment/Regularisation Entries – Accounting Base"
+msgstr "17.3 - Λοιπές Εγγραφές Τακτοποίησης Εσόδων – Λογιστική Βάση"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_4
+msgid "17.4 - Other Income Adjustment/Regularisation Entries – Tax Base"
+msgstr "17.4 - Λοιπές Εγγραφές Τακτοποίησης Εσόδων – Φορολογική Βάση"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_5
+msgid "17.5 - Other Expense Adjustment/Regularisation Entries – Accounting Base"
+msgstr "17.5 - Λοιπές Εγγραφές Τακτοποίησης Εξόδων – Λογιστική Βάση"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__17_6
+msgid "17.6 - Other Expense Adjustment/Regularisation Entries – Tax Base"
+msgstr "17.6 - Λοιπές Εγγραφές Τακτοποίησης Εξόδων – Φορολογική Βάση"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__2_1
+msgid "2.1 - Service Rendered Invoice"
+msgstr "2.1 - Τιμολόγιο Παροχής Υπηρεσιών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__2_2
+msgid "2.2 - Intra-community Service Rendered Invoice"
+msgstr "2.2 - Τιμολόγιο Παροχής / Ενδοκοινοτική Παροχή Υπηρεσιών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__2_3
+msgid "2.3 - Third Country Service Rendered Invoice"
+msgstr "2.3 - Τιμολόγιο Παροχής / Παροχή Υπηρεσιών Τρίτων Χωρών"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__2_4
+msgid "2.4 - Service Rendered Invoice/Supplemental Accounting Source Document"
+msgstr "2.4 - Τιμολόγιο Παροχής / Συμπληρωματικό Παραστατικό"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__3_1
+msgid "3.1 - Proof of Expenditure (non-liable Issuer)"
+msgstr "3.1 - Τίτλος Κτήσης (μη υπόχρεος Εκδότης)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__3_2
+msgid "3.2 - Proof of Expenditure (denial of issuance by liable Issuer)"
+msgstr "3.2 - Τίτλος Κτήσης (άρνηση έκδοσης από υπόχρεο Εκδότη)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__5_1
+msgid "5.1 - Credit Invoice/Associated"
+msgstr "5.1 - Πιστωτικό Τιμολόγιο / Συσχετιζόμενο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__5_2
+msgid "5.2 - Credit Invoice/Non-Associated"
+msgstr "5.2 - Πιστωτικό Τιμολόγιο / Μη Συσχετιζόμενο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__6_1
+msgid "6.1 - Self-Delivery Record"
+msgstr "6.1 - Στοιχείο Αυτοπαράδοσης"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__6_2
+msgid "6.2 - Self-Supply Record"
+msgstr "6.2 - Στοιχείο Ιδιοχρησιμοποίησης"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__7_1
+msgid "7.1 - Contract – Income"
+msgstr "7.1 - Συμβόλαιο – Έσοδο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__8_1
+msgid "8.1 - Rents – Income"
+msgstr "8.1 - Ενοίκια – Έσοδο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_journal__l10n_gr_edi_inv_type_default__8_2
+msgid "8.2 - Special Record – Accommodation Tax Collection/Payment Receipt"
+msgstr "8.2 - Ειδικό Στοιχείο – Απόδειξη Είσπραξης/Πληρωμής Φόρου Διαμονής"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_move__l10n_gr_prov_state__abandoned
+msgid "Abandoned (issue date passed)"
+msgstr "Εγκαταλείφθηκε (πέρασε η ημερομηνία έκδοσης)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__algorithm
+msgid "Algorithm"
+msgstr "Αλγόριθμος"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_verification_hash
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_verification_hash
+msgid "Authentication String"
+msgstr "Συμβολοσειρά Αυθεντικοποίησης"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_company__l10n_gr_prov_auto_send
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_config_settings__l10n_gr_prov_auto_send
+msgid "Auto-send on Post"
+msgstr "Αυτόματη διαβίβαση κατά την καταχώριση"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_b2g
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_b2g
+msgid "B2G (Public Sector)"
+msgstr "B2G (Δημόσιος Τομέας)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_b2g_status
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_b2g_status
+msgid "B2G Status"
+msgstr "Κατάσταση B2G"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.view_move_form_l10n_gr_prov
+msgid "B2G — Public Contracts (Peppol)"
+msgstr "B2G — Δημόσιες Συμβάσεις (Peppol)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_budget_ref
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_budget_ref
+msgid "Budget Identifier (BT-11)"
+msgstr "Αναγνωριστικό Προϋπολογισμού (BT-11)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_budget_type
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_budget_type
+msgid "Budget Type (BT-11)"
+msgstr "Τύπος Προϋπολογισμού (BT-11)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_buyer_ref
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_buyer_ref
+msgid "Buyer Reference (BT-10)"
+msgstr "Αναφορά Αγοραστή (BT-10)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_product_product__l10n_gr_prov_cpv
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_product_template__l10n_gr_prov_cpv
+msgid "CPV Code"
+msgstr "Κωδικός CPV"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_vehicle__company_id
+msgid "Company"
+msgstr "Εταιρεία"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_cls_default__create_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_event__create_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__create_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__create_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_vehicle__create_uid
+msgid "Created by"
+msgstr "Δημιουργήθηκε από"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_cls_default__create_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_event__create_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__create_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__create_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_vehicle__create_date
+msgid "Created on"
+msgstr "Δημιουργήθηκε στις"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__currency_id
+msgid "Currency"
+msgstr "Νόμισμα"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_company__l10n_gr_prov_provider
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_config_settings__l10n_gr_prov_provider
+msgid "E-Invoicing Provider"
+msgstr "Πάροχος Ηλεκτρονικής Τιμολόγησης"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_move__l10n_gr_prov_state__error
+msgid "Error"
+msgstr "Σφάλμα"
+
+#. module: l10n_gr_provider_base
+#: model:ir.actions.server,name:l10n_gr_provider_base.cron_l10n_gr_prov_poll_delivery_ir_actions_server
+msgid "GR Provider: Poll Delivery Note Status"
+msgstr "Πάροχος GR: Έλεγχος κατάστασης δελτίων αποστολής"
+
+#. module: l10n_gr_provider_base
+#: model:ir.actions.server,name:l10n_gr_provider_base.ir_cron_l10n_gr_prov_process_ir_actions_server
+msgid "Greek E-Invoicing Provider: process queue"
+msgstr "Ελληνικός πάροχος ηλεκτρονικής τιμολόγησης: επεξεργασία ουράς"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_invoice_identifier
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_invoice_identifier
+msgid "Invoice Identifier"
+msgstr "Αναγνωριστικό Παραστατικού"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_move__l10n_gr_prov_state__sent
+msgid "Issued (Marked)"
+msgstr "Εκδόθηκε (με MARK)"
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "Issued through the e-invoicing provider. MARK: %s"
+msgstr "Εκδόθηκε μέσω του παρόχου ηλεκτρονικής τιμολόγησης. MARK: %s"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_cls_default__write_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_event__write_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__write_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__write_uid
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_vehicle__write_uid
+msgid "Last Updated by"
+msgstr "Τελευταία ενημέρωση από"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_cls_default__write_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_event__write_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__write_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__write_date
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_vehicle__write_date
+msgid "Last Updated on"
+msgstr "Τελευταία ενημέρωση στις"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.view_move_form_l10n_gr_prov
+msgid "Legal Markings (A.1035/2020)"
+msgstr "Νόμιμα Στοιχεία (Α.1035/2020)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__link_base_url
+msgid "Link Base URL"
+msgstr "Βασική διεύθυνση συνδέσμου (URL)"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.report_gr_invoice_80mm_body
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.report_gr_invoice_a4_body
+msgid "Logo"
+msgstr "Λογότυπο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_mark
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_mark
+msgid "MARK (Provider)"
+msgstr "MARK (Πάροχος)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_event__move_id
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_payment__move_id
+msgid "Move"
+msgstr "Κίνηση"
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "No e-invoicing provider is configured for this document."
+msgstr "Δεν έχει ρυθμιστεί πάροχος ηλεκτρονικής τιμολόγησης για αυτό το παραστατικό."
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__res_company__l10n_gr_prov_provider__none
+msgid "None"
+msgstr "Κανένα"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_offline_token
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_offline_token
+msgid "Offline QR Token"
+msgstr "Διακριτικό Offline QR"
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "Only posted documents can be looked up at the provider."
+msgstr "Μόνο καταχωρημένα παραστατικά μπορούν να αναζητηθούν στον πάροχο."
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "Only posted documents can be sent to the provider."
+msgstr "Μόνο καταχωρημένα παραστατικά μπορούν να σταλούν στον πάροχο."
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.product_template_form_l10n_gr_prov
+msgid "Overrides the automatic suggestion from the product type above."
+msgstr "Αντικαθιστά την αυτόματη πρόταση από τον τύπο προϊόντος παραπάνω."
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_pdf_uploaded
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_pdf_uploaded
+msgid "PDF Uploaded to Provider"
+msgstr "PDF ανέβηκε στον πάροχο"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_previously_submitted
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_previously_submitted
+msgid "Previously Submitted"
+msgstr "Έχει ήδη υποβληθεί"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_error
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_error
+msgid "Provider Error"
+msgstr "Σφάλμα Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_invoice_id
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_invoice_id
+msgid "Provider Invoice ID"
+msgstr "ID Παραστατικού Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.report_invoice_document_l10n_gr_prov
+msgid "Provider QR"
+msgstr "QR Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_qr_png
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_qr_png
+msgid "Provider QR (PNG)"
+msgstr "QR Παρόχου (PNG)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_qr_url
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_qr_url
+msgid "Provider QR URL"
+msgstr "URL QR Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_send_datetime
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_send_datetime
+msgid "Provider Sent At"
+msgstr "Στάλθηκε στον Πάροχο στις"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_provider_url
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_provider_url
+msgid "Provider Site"
+msgstr "Ιστότοπος Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_state
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_state
+msgid "Provider Status"
+msgstr "Κατάσταση Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_company__l10n_gr_prov_test_env
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_res_config_settings__l10n_gr_prov_test_env
+msgid "Provider Test Environment"
+msgstr "Δοκιμαστικό Περιβάλλον Παρόχου"
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "Provider submission failed: %s"
+msgstr "Η υποβολή στον πάροχο απέτυχε: %s"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_purchase_order_ref
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_purchase_order_ref
+msgid "Purchase Order (BT-13)"
+msgstr "Παραγγελία Αγοράς (BT-13)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_delivery_wizard__qr_url
+msgid "QR URL"
+msgstr "URL QR"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_move__l10n_gr_prov_state__queued
+msgid "Queued at Provider (AADE offline)"
+msgstr "Στην ουρά του Παρόχου (ΑΑΔΕ εκτός σύνδεσης)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_prov_receiving_advice_ref
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_prov_receiving_advice_ref
+msgid "Receiving Advice Reference (BT-15)"
+msgstr "Αναφορά Δελτίου Παραλαβής (BT-15)"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.view_move_form_l10n_gr_prov
+msgid "Refresh B2G Status"
+msgstr "Ανανέωση Κατάστασης B2G"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_l10n_gr_prov_offline_key__secret
+msgid "Secret"
+msgstr "Μυστικό κλειδί"
+
+#. module: l10n_gr_provider_base
+#: model_terms:ir.ui.view,arch_db:l10n_gr_provider_base.view_move_form_l10n_gr_prov
+msgid "Status"
+msgstr "Κατάσταση"
+
+#. module: l10n_gr_provider_base
+#: code:addons/l10n_gr_provider_base/models/account_move.py:0
+msgid "This document already has a MARK from the provider."
+msgstr "Το παραστατικό έχει ήδη MARK από τον πάροχο."
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields.selection,name:l10n_gr_provider_base.selection__account_move__l10n_gr_prov_state__to_send
+msgid "To Send"
+msgstr "Προς Αποστολή"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model,name:l10n_gr_provider_base.model_l10n_gr_prov_cls_default
+msgid "myDATA Classification Default (override)"
+msgstr "Προεπιλογή Χαρακτηρισμού myDATA (παράκαμψη)"
+
+#. module: l10n_gr_provider_base
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_bank_statement_line__l10n_gr_edi_inv_type
+#: model:ir.model.fields,field_description:l10n_gr_provider_base.field_account_move__l10n_gr_edi_inv_type
+msgid "myDATA Invoice Type"
+msgstr "Τύπος Παραστατικού myDATA"

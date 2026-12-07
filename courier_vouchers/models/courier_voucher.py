@@ -110,7 +110,7 @@ class CourierVoucher(models.Model):
             'recipient_company': p.parent_id.name if p.parent_id else False,
             'street': street, 'street_number': number,
             'zip': p.zip, 'city': p.city,
-            'phone': p.phone, 'mobile': getattr(p, 'mobile', False) or p.phone,
+            'phone': p.phone, 'mobile': getattr(p, 'kinito', False) or p.phone,
             'email': p.email,
         }
 

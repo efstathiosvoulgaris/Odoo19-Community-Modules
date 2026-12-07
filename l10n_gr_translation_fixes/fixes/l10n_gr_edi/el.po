@@ -1,0 +1,460 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 19.0 el overrides (l10n_gr_edi) r2\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__1
+msgid "1 - Domestic Payments Account Number"
+msgstr "1 - Αριθμός Λογαριασμού Πληρωμών Εσωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_1
+msgid "1.1 - Sales Invoice"
+msgstr "1.1 - Τιμολόγιο Πώλησης"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_2
+msgid "1.2 - Sales Invoice/Intra-community Supplies"
+msgstr "1.2 - Τιμολόγιο Πώλησης / Ενδοκοινοτικές Παραδόσεις"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_3
+msgid "1.3 - Sales Invoice/Third Country Supplies"
+msgstr "1.3 - Τιμολόγιο Πώλησης / Παραδόσεις Τρίτων Χωρών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_4
+msgid "1.4 - Sales Invoice/Sale on Behalf of Third Parties"
+msgstr "1.4 - Τιμολόγιο Πώλησης / Πώληση για Λογαριασμό Τρίτων"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_5
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_5
+msgid "1.5 - Sales Invoice/Clearance of Sales on Behalf of Third Parties – Fees from Sales on Behalf of Third Parties"
+msgstr "1.5 - Τιμολόγιο Πώλησης / Εκκαθάριση Πωλήσεων Τρίτων – Αμοιβή από Πωλήσεις Τρίτων"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__1_6
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__1_6
+msgid "1.6 - Sales Invoice/Supplemental Accounting Source Document"
+msgstr "1.6 - Τιμολόγιο Πώλησης / Συμπληρωματικό Παραστατικό"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__11_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__11_1
+msgid "11.1 - Retail Sales Receipt"
+msgstr "11.1 - ΑΛΠ (Απόδειξη Λιανικής Πώλησης)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__11_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__11_2
+msgid "11.2 - Service Rendered Receipt"
+msgstr "11.2 - ΑΠΥ (Απόδειξη Παροχής Υπηρεσιών)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__11_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__11_3
+msgid "11.3 - Simplified Invoice"
+msgstr "11.3 - Απλοποιημένο Τιμολόγιο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__11_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__11_4
+msgid "11.4 - Retail Sales Credit Note"
+msgstr "11.4 - Πιστωτικό Στοιχείο Λιανικής"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__11_5
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__11_5
+msgid "11.5 - Retail Sales Receipt on Behalf of Third Parties"
+msgstr "11.5 - Απόδειξη Λιανικής Πώλησης για Λογαριασμό Τρίτων"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_1
+msgid "13.1 - Expenses – Domestic/Foreign Retail Transaction Purchases"
+msgstr "13.1 - Έξοδα – Αγορές Λιανικών Συναλλαγών Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_2
+msgid "13.2 - Domestic/Foreign Retail Transaction Provision"
+msgstr "13.2 - Παροχή Λιανικών Συναλλαγών Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_3
+msgid "13.3 - Shared Utility Bills"
+msgstr "13.3 - Κοινόχρηστα"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_30
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_30
+msgid "13.30 - Self-Declared Entity Accounting Source Documents (Dynamic)"
+msgstr "13.30 - Παραστατικά Οντότητας ως Αναλυτικό Δελτίο Λογιστικής (Δυναμικό)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_31
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_31
+msgid "13.31 - Domestic/Foreign Retail Sales Credit Note"
+msgstr "13.31 - Πιστωτικό Στοιχείο Λιανικής Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__13_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__13_4
+msgid "13.4 - Subscriptions"
+msgstr "13.4 - Συνδρομές"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_1
+msgid "14.1 - Invoice/Intra-community Acquisitions"
+msgstr "14.1 - Τιμολόγιο / Ενδοκοινοτικές Αποκτήσεις"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_2
+msgid "14.2 - Invoice/Third Country Acquisitions"
+msgstr "14.2 - Τιμολόγιο / Αποκτήσεις Τρίτων Χωρών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_3
+msgid "14.3 - Invoice/Intra-community Services Receipt"
+msgstr "14.3 - Τιμολόγιο / Ενδοκοινοτική Λήψη Υπηρεσιών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_30
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_30
+msgid "14.30 - Self-Declared Entity Accounting Source Documents (Dynamic)"
+msgstr "14.30 - Παραστατικά Οντότητας ως Αναλυτικό Δελτίο Λογιστικής (Δυναμικό)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_31
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_31
+msgid "14.31 - Domestic/Foreign Credit Note"
+msgstr "14.31 - Πιστωτικό Εσωτερικού/Εξωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_4
+msgid "14.4 - Invoice/Third Country Services Receipt"
+msgstr "14.4 - Τιμολόγιο / Λήψη Υπηρεσιών Τρίτων Χωρών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__14_5
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__14_5
+msgid "14.5 - EFKA"
+msgstr "14.5 - ΕΦΚΑ"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__15_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__15_1
+msgid "15.1 - Contract-Expense"
+msgstr "15.1 - Συμβόλαιο – Έξοδο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__16_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__16_1
+msgid "16.1 - Rent-Expense"
+msgstr "16.1 - Ενοίκιο – Έξοδο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_1
+msgid "17.1 - Payroll"
+msgstr "17.1 - Μισθοδοσία"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_2
+msgid "17.2 - Amortisations"
+msgstr "17.2 - Αποσβέσεις"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_3
+msgid "17.3 - Other Income Adjustment/Regularisation Entries – Accounting Base"
+msgstr "17.3 - Λοιπές Εγγραφές Τακτοποίησης Εσόδων – Λογιστική Βάση"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_4
+msgid "17.4 - Other Income Adjustment/Regularisation Entries – Tax Base"
+msgstr "17.4 - Λοιπές Εγγραφές Τακτοποίησης Εσόδων – Φορολογική Βάση"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_5
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_5
+msgid "17.5 - Other Expense Adjustment/Regularisation Entries – Accounting Base"
+msgstr "17.5 - Λοιπές Εγγραφές Τακτοποίησης Εξόδων – Λογιστική Βάση"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__17_6
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__17_6
+msgid "17.6 - Other Expense Adjustment/Regularisation Entries – Tax Base"
+msgstr "17.6 - Λοιπές Εγγραφές Τακτοποίησης Εξόδων – Φορολογική Βάση"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__2
+msgid "2 - Foreign Payments Account Number"
+msgstr "2 - Αριθμός Λογαριασμού Πληρωμών Εξωτερικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__2_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__2_1
+msgid "2.1 - Service Rendered Invoice"
+msgstr "2.1 - Τιμολόγιο Παροχής Υπηρεσιών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__2_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__2_2
+msgid "2.2 - Intra-community Service Rendered Invoice"
+msgstr "2.2 - Τιμολόγιο Παροχής / Ενδοκοινοτική Παροχή Υπηρεσιών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__2_3
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__2_3
+msgid "2.3 - Third Country Service Rendered Invoice"
+msgstr "2.3 - Τιμολόγιο Παροχής / Παροχή Υπηρεσιών Τρίτων Χωρών"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__2_4
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__2_4
+msgid "2.4 - Service Rendered Invoice/Supplemental Accounting Source Document"
+msgstr "2.4 - Τιμολόγιο Παροχής / Συμπληρωματικό Παραστατικό"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__3
+msgid "3 - Cash"
+msgstr "3 - Μετρητά"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__3_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__3_1
+msgid "3.1 - Proof of Expenditure (non-liable Issuer)"
+msgstr "3.1 - Τίτλος Κτήσης (μη υπόχρεος Εκδότης)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__3_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__3_2
+msgid "3.2 - Proof of Expenditure (denial of issuance by liable Issuer)"
+msgstr "3.2 - Τίτλος Κτήσης (άρνηση έκδοσης από υπόχρεο Εκδότη)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__4
+msgid "4 - Check"
+msgstr "4 - Επιταγή"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__5
+msgid "5 - On credit"
+msgstr "5 - Επί πιστώσει"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__5_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__5_1
+msgid "5.1 - Credit Invoice/Associated"
+msgstr "5.1 - Πιστωτικό Τιμολόγιο / Συσχετιζόμενο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__5_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__5_2
+msgid "5.2 - Credit Invoice/Non-Associated"
+msgstr "5.2 - Πιστωτικό Τιμολόγιο / Μη Συσχετιζόμενο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__6
+msgid "6 - Web Banking"
+msgstr "6 - Web Banking"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__6_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__6_1
+msgid "6.1 - Self-Delivery Record"
+msgstr "6.1 - Στοιχείο Αυτοπαράδοσης"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__6_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__6_2
+msgid "6.2 - Self-Supply Record"
+msgstr "6.2 - Στοιχείο Ιδιοχρησιμοποίησης"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_payment_method__7
+msgid "7 - POS / e-POS"
+msgstr "7 - POS / e-POS"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__7_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__7_1
+msgid "7.1 - Contract – Income"
+msgstr "7.1 - Συμβόλαιο – Έσοδο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__8_1
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__8_1
+msgid "8.1 - Rents – Income"
+msgstr "8.1 - Ενοίκια – Έσοδο"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_inv_type__8_2
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type__8_2
+msgid "8.2 - Special Record – Accommodation Tax Collection/Payment Receipt"
+msgstr "8.2 - Ειδικό Στοιχείο – Απόδειξη Είσπραξης/Πληρωμής Φόρου Διαμονής"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_company__l10n_gr_edi_aade_key
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_config_settings__l10n_gr_edi_aade_key
+msgid "AADE Subscription Key"
+msgstr "Κλειδί Συνδρομής ΑΑΔΕ"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_company__l10n_gr_edi_aade_id
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_config_settings__l10n_gr_edi_aade_id
+msgid "AADE User ID"
+msgstr "Όνομα Χρήστη ΑΑΔΕ"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_company__l10n_gr_edi_branch_number
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_config_settings__l10n_gr_edi_branch_number
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_partner__l10n_gr_edi_branch_number
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_users__l10n_gr_edi_branch_number
+msgid "Branch Number"
+msgstr "Αριθμός Εγκατάστασης"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_bank_statement_line__l10n_gr_edi_cls_mark
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move__l10n_gr_edi_cls_mark
+msgid "Classification Mark"
+msgstr "MARK Χαρακτηρισμού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_bank_statement_line__l10n_gr_edi_correlation_id
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move__l10n_gr_edi_correlation_id
+msgid "Correlated Invoice"
+msgstr "Συσχετιζόμενο Παραστατικό"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_document__datetime
+msgid "Datetime"
+msgstr "Ημερομηνία/Ώρα"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_tax__l10n_gr_edi_default_tax_exemption_category
+msgid "Default Tax Exemption Category"
+msgstr "Προεπιλεγμένη Κατηγορία Απαλλαγής ΦΠΑ"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.res_config_settings_form_inherit_l10n_gr_edi
+msgid "Electronic Invoicing - myDATA"
+msgstr "Ηλεκτρονική Τιμολόγηση - myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_company__l10n_gr_edi_test_env
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_res_config_settings__l10n_gr_edi_test_env
+msgid "Greece Test Environment"
+msgstr "Δοκιμαστικό Περιβάλλον (Ελλάδα)"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_preferred_classification__l10n_gr_edi_inv_type
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.account_move_form_inherit_l10n_gr_edi
+msgid "Invoice Type"
+msgstr "Τύπος Παραστατικού"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_document__state__invoice_error
+msgid "Invoice send failed"
+msgstr "Η αποστολή του παραστατικού απέτυχε"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__account_move__l10n_gr_edi_state__invoice_sent
+#: model:ir.model.fields.selection,name:l10n_gr_edi.selection__l10n_gr_edi_document__state__invoice_sent
+msgid "Invoice sent"
+msgstr "Το παραστατικό εστάλη"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_bank_statement_line__l10n_gr_edi_mark
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move__l10n_gr_edi_mark
+msgid "Mark"
+msgstr "MARK"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.view_company_form
+msgid "MyDATA"
+msgstr "myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.actions.server,name:l10n_gr_edi.l10n_gr_edi_action_try_send_batch
+msgid "Send to myDATA"
+msgstr "Αποστολή στο myDATA"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.view_account_invoice_filter_inherit_l10n_gr_edi
+msgid "Sent to myDATA"
+msgstr "Εστάλη στο myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move_line__l10n_gr_edi_tax_exemption_category
+msgid "Tax Exemption Category"
+msgstr "Κατηγορία Απαλλαγής ΦΠΑ"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.view_account_invoice_filter_inherit_l10n_gr_edi
+msgid "To send to myDATA"
+msgstr "Προς αποστολή στο myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move_line__l10n_gr_edi_cls_vat
+msgid "VAT Classification"
+msgstr "Χαρακτηρισμός ΦΠΑ"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_document__attachment_id
+msgid "XML File"
+msgstr "Αρχείο XML"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move_line__l10n_gr_edi_cls_category
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_preferred_classification__l10n_gr_edi_cls_category
+msgid "myDATA Category"
+msgstr "Κατηγορία myDATA"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.product_template_form_view_inherit_l10n_gr_edi
+msgid "myDATA Classification"
+msgstr "Χαρακτηρισμός myDATA"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.res_config_settings_form_inherit_l10n_gr_edi
+msgid "myDATA Credentials"
+msgstr "Διαπιστευτήρια myDATA"
+
+#. module: l10n_gr_edi
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.report_invoice_document
+msgid "myDATA Mark"
+msgstr "MARK myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_bank_statement_line__l10n_gr_edi_state
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move__l10n_gr_edi_state
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_document__state
+#: model_terms:ir.ui.view,arch_db:l10n_gr_edi.view_account_invoice_filter_inherit_l10n_gr_edi
+msgid "myDATA Status"
+msgstr "Κατάσταση myDATA"
+
+#. module: l10n_gr_edi
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_account_move_line__l10n_gr_edi_cls_type
+#: model:ir.model.fields,field_description:l10n_gr_edi.field_l10n_gr_edi_preferred_classification__l10n_gr_edi_cls_type
+msgid "myDATA Type"
+msgstr "Τύπος myDATA"

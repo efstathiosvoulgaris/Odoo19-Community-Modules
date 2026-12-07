@@ -35,7 +35,7 @@ class ServiceContract(models.Model):
         string='Λήξη', required=True, tracking=True,
         default=lambda self: _one_year_end(fields.Date.context_today(self)))
     company_id = fields.Many2one(
-        'res.company', required=True, default=lambda self: self.env.company)
+        'res.company', 'Εταιρεία', required=True, default=lambda self: self.env.company)
     currency_id = fields.Many2one(related='company_id.currency_id')
     amount = fields.Monetary(
         string='Ποσό', currency_field='currency_id', tracking=True,

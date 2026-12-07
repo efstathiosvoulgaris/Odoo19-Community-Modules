@@ -1,0 +1,48 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_gr_provider_pos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_verification_hash
+msgid "Authentication String"
+msgstr "Συμβολοσειρά Αυθεντικοποίησης"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_mark
+msgid "MARK (Provider)"
+msgstr "MARK (Πάροχος)"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_doc_name
+msgid "Number"
+msgstr "Αριθμός"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model,name:l10n_gr_provider_pos.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "Μέθοδοι Πληρωμής Σημείου Πώλησης"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_qr_url
+msgid "Provider QR URL"
+msgstr "URL QR Παρόχου"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_state
+msgid "Provider Status"
+msgstr "Κατάσταση Παρόχου"
+
+#. module: l10n_gr_provider_pos
+#: model:ir.model.fields,field_description:l10n_gr_provider_pos.field_pos_order__l10n_gr_prov_inv_type
+msgid "myDATA Invoice Type"
+msgstr "Τύπος Παραστατικού myDATA"

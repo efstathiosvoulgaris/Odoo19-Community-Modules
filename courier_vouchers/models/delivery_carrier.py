@@ -12,7 +12,7 @@ import base64
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError, ValidationError
 
-LIVE_STATES = ('created', 'printed', 'manifested')
+LIVE_STATES = ('created', 'printed', 'manifested', 'delivered')
 
 
 class DeliveryCarrier(models.Model):

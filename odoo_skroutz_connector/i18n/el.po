@@ -1,0 +1,770 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* odoo_skroutz_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.constraint,message:odoo_skroutz_connector.constraint_skroutz_order_code_uniq
+msgid "A Skroutz order with this code already exists."
+msgstr "Υπάρχει ήδη παραγγελία Skroutz με αυτόν τον κωδικό."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_api_token
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "API Token"
+msgstr "Διακριτικό API (Token)"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Accept"
+msgstr "Αποδοχή"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_accept_wizard_view_form
+msgid "Accept Order"
+msgstr "Αποδοχή Παραγγελίας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model,name:odoo_skroutz_connector.model_skroutz_accept_wizard
+msgid "Accept Skroutz Order"
+msgstr "Αποδοχή Παραγγελίας Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__accepted
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Accepted"
+msgstr "Αποδεκτή"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_season__autumn
+msgid "Autumn"
+msgstr "Φθινόπωρο"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Availability label shown when a product has 0 stock."
+msgstr "Ετικέτα διαθεσιμότητας όταν ένα προϊόν έχει 0 απόθεμα."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_accept_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_reject_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_ship_wizard_view_form
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__cancelled
+msgid "Cancelled"
+msgstr "Ακυρώθηκε"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_reject_wizard__rejection_reason__undeliverable
+msgid "Cannot Deliver to Address"
+msgstr "Αδυναμία Παράδοσης στη Διεύθυνση"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_markup_excluded_categ_ids
+msgid "Categories Without Markup"
+msgstr "Κατηγορίες Χωρίς Προσαύξηση"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_category_path
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_category_path
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.product_template_form_view_skroutz
+msgid "Category Path"
+msgstr "Διαδρομή Κατηγορίας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_city
+msgid "City"
+msgstr "Πόλη"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_color
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_color
+msgid "Color (Skroutz)"
+msgstr "Χρώμα (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_accept_wizard_view_form
+msgid "Confirm Accept"
+msgstr "Επιβεβαίωση Αποδοχής"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_reject_wizard_view_form
+msgid "Confirm Rejection"
+msgstr "Επιβεβαίωση Απόρριψης"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_ship_wizard_view_form
+msgid "Confirm Shipment"
+msgstr "Επιβεβαίωση Αποστολής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_country_code
+msgid "Country"
+msgstr "Χώρα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__courier
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__courier
+msgid "Courier"
+msgstr "Courier"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_ship_wizard__courier__courier_center
+msgid "Courier Center"
+msgstr "Κέντρο Courier"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__courier_voucher
+msgid "Courier Voucher URL"
+msgstr "URL Voucher Courier"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Create Sale Order"
+msgstr "Δημιουργία Παραγγελίας Πώλησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__create_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__create_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__create_uid
+msgid "Created by"
+msgstr "Δημιουργήθηκε από"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__create_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__create_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__create_date
+msgid "Created on"
+msgstr "Δημιουργήθηκε στις"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Customer"
+msgstr "Πελάτης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__comments
+msgid "Customer Comments"
+msgstr "Σχόλια Πελάτη"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_name
+msgid "Customer Name"
+msgstr "Όνομα Πελάτη"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Customer comments…"
+msgstr "Σχόλια πελάτη…"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Default Availability (0 stock)"
+msgstr "Προεπιλεγμένη Διαθεσιμότητα (0 απόθεμα)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_default_availability
+msgid "Default Availability (out of stock)"
+msgstr "Προεπιλεγμένη Διαθεσιμότητα (εκτός αποθέματος)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__delivered
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Delivered"
+msgstr "Παραδόθηκε"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_default_availability__delivery_1_to_3_days
+msgid "Delivery 1 to 3 days"
+msgstr "Παράδοση σε 1 έως 3 ημέρες"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_default_availability__delivery_4_to_6_days
+msgid "Delivery 4 to 6 days"
+msgstr "Παράδοση σε 4 έως 6 ημέρες"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_default_availability__delivery_up_to_12_days
+msgid "Delivery up to 12 days"
+msgstr "Παράδοση έως 12 ημέρες"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__dispatch_until
+msgid "Dispatch Until"
+msgstr "Αποστολή Έως"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__dispatched
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Dispatched"
+msgstr "Απεστάλη"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Download XML"
+msgstr "Λήψη XML"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_email
+msgid "Email"
+msgstr "Email"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_accept_wizard_view_form
+msgid "Enter the Pickup Location ID from the available options above."
+msgstr "Εισάγετε το ID Σημείου Παραλαβής από τις διαθέσιμες επιλογές παραπάνω."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_accept_wizard_view_form
+msgid "Enter the Pickup Window ID from the available options above."
+msgstr "Εισάγετε το ID Παραθύρου Παραλαβής από τις διαθέσιμες επιλογές παραπάνω."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__expired
+msgid "Expired"
+msgstr "Έληξε"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__expires_at
+msgid "Expires At"
+msgstr "Λήγει στις"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.product_template_form_view_skroutz
+msgid "Feed Status"
+msgstr "Κατάσταση Feed"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_feed_token
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Feed Token"
+msgstr "Διακριτικό Feed (Token)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_feed_url
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Feed URL"
+msgstr "URL Feed"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__payment_cost
+msgid "Fees (Skroutz)"
+msgstr "Χρεώσεις (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Financials"
+msgstr "Οικονομικά"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_first_name
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_first_name
+msgid "First Name"
+msgstr "Όνομα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_markup_type__fixed
+msgid "Fixed amount"
+msgstr "Σταθερό ποσό"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__for_return
+msgid "For Return"
+msgstr "Για Επιστροφή"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__fulfilled_by_skroutz
+msgid "Fulfilled by Skroutz (FBS)"
+msgstr "Εκπλήρωση από Skroutz (FBS)"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Give this URL to Skroutz to fetch your product feed."
+msgstr "Δώστε αυτό το URL στο Skroutz για να διαβάζει το feed των προϊόντων σας."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_default_availability__in_stock
+msgid "In stock (Express)"
+msgstr "Σε απόθεμα (Express)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_include_zero_stock
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Include 0-stock products"
+msgstr "Συμπερίληψη προϊόντων με 0 απόθεμα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_last_name
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_last_name
+msgid "Last Name"
+msgstr "Επώνυμο"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__write_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__write_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Τελευταία ενημέρωση από"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__write_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__write_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__write_date
+msgid "Last Updated on"
+msgstr "Τελευταία ενημέρωση στις"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Leave empty for no protection"
+msgstr "Αφήστε κενό για να μην υπάρχει προστασία"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_mpn
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_mpn
+msgid "MPN (Skroutz)"
+msgstr "MPN (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__shop_uid
+msgid "MPN / Shop UID"
+msgstr "MPN / Shop UID"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Mark as Dispatched"
+msgstr "Σήμανση ως Απεσταλμένη"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_ship_wizard_view_form
+msgid "Mark as Dispatched (FBM)"
+msgstr "Σήμανση ως Απεσταλμένη (FBM)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_markup_value
+msgid "Markup"
+msgstr "Προσαύξηση"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_markup_type
+msgid "Markup Type"
+msgstr "Τύπος Προσαύξησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_mobile
+msgid "Mobile"
+msgstr "Κινητό"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_no_markup
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_no_markup
+msgid "No Markup (Skroutz)"
+msgstr "Χωρίς Προσαύξηση (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "No Sale Order"
+msgstr "Χωρίς Παραγγελία Πώλησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__number_of_parcels
+msgid "Number of Parcels"
+msgstr "Αριθμός Δεμάτων"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__open
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Open"
+msgstr "Ανοιχτή"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.product_template_form_view_skroutz
+msgid "Optional Skroutz Fields"
+msgstr "Προαιρετικά Πεδία Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__order_id
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__order_id
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__order_id
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__order_id
+msgid "Order"
+msgstr "Παραγγελία"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Order Info"
+msgstr "Στοιχεία Παραγγελίας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__line_ids
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Order Lines"
+msgstr "Γραμμές Παραγγελίας"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Order Management (API)"
+msgstr "Διαχείριση Παραγγελιών (API)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.ui.menu,name:odoo_skroutz_connector.menu_skroutz_orders
+msgid "Orders"
+msgstr "Παραγγελίες"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_reject_wizard__rejection_reason__other
+msgid "Other"
+msgstr "Άλλο"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_reject_wizard__rejection_reason__out_of_stock
+msgid "Out of Stock"
+msgstr "Εκτός Αποθέματος"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_outlet
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_outlet
+msgid "Outlet (Skroutz)"
+msgstr "Outlet (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__partially_delivered
+msgid "Partially Delivered"
+msgstr "Μερικώς Παραδομένη"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__partially_returned
+msgid "Partially Returned"
+msgstr "Μερικώς Επιστραφείσα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__payment_method
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Payment Method"
+msgstr "Τρόπος Πληρωμής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__res_config_settings__skroutz_markup_type__percent
+msgid "Percentage (%)"
+msgstr "Ποσοστό (%)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_phone
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_phone
+msgid "Phone"
+msgstr "Τηλέφωνο"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__pickup_location
+msgid "Pickup Location ID"
+msgstr "ID Σημείου Παραλαβής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__pickup_window
+msgid "Pickup Window ID"
+msgstr "ID Παραθύρου Παραλαβής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__created_at
+msgid "Placed At"
+msgstr "Τοποθετήθηκε στις"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Preview Feed"
+msgstr "Προεπισκόπηση Feed"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Price Markup"
+msgstr "Προσαύξηση Τιμής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__product_name
+msgid "Product Name"
+msgstr "Όνομα Προϊόντος"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__quantity
+msgid "Qty"
+msgstr "Ποσ."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__skroutz_data
+msgid "Raw API Data"
+msgstr "Ακατέργαστα Δεδομένα API"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Raw Data"
+msgstr "Ακατέργαστα Δεδομένα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__is_ready_for_dispatch
+msgid "Ready for Dispatch"
+msgstr "Έτοιμη για Αποστολή"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_reject_wizard__rejection_reason
+msgid "Reason"
+msgstr "Αιτία"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_region
+msgid "Region"
+msgstr "Περιοχή"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_size_fit__regular
+msgid "Regular"
+msgstr "Κανονικό"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Reject"
+msgstr "Απόρριψη"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_reject_wizard_view_form
+msgid "Reject Order"
+msgstr "Απόρριψη Παραγγελίας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model,name:odoo_skroutz_connector.model_skroutz_reject_wizard
+msgid "Reject Skroutz Order"
+msgstr "Απόρριψη Παραγγελίας Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__rejected
+msgid "Rejected"
+msgstr "Απορρίφθηκε"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Required — webhook calls are refused while empty"
+msgstr "Υποχρεωτικό — οι κλήσεις webhook απορρίπτονται όσο είναι κενό"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_order__state__returned
+msgid "Returned"
+msgstr "Επιστράφηκε"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__odoo_order_id
+msgid "Sale Order"
+msgstr "Παραγγελία Πώλησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_season
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_season
+msgid "Season (Skroutz)"
+msgstr "Σεζόν (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__set_as_ready_required
+msgid "Set as Ready Required"
+msgstr "Απαιτείται Σήμανση ως Έτοιμη"
+
+#. module: odoo_skroutz_connector
+#: model:ir.ui.menu,name:odoo_skroutz_connector.menu_skroutz_settings
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model,name:odoo_skroutz_connector.model_skroutz_ship_wizard
+msgid "Ship Skroutz Order"
+msgstr "Αποστολή Παραγγελίας Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Shipping"
+msgstr "Αποστολή"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Shipping Address"
+msgstr "Διεύθυνση Αποστολής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__shipping_cost
+msgid "Shipping Cost"
+msgstr "Κόστος Αποστολής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_shipping_cost
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_shipping_cost
+msgid "Shipping Cost (Skroutz)"
+msgstr "Κόστος Αποστολής (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_reject_wizard__rejection_reason__shipping_delay
+msgid "Shipping Delay"
+msgstr "Καθυστέρηση Αποστολής"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_size_fit
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_size_fit
+msgid "Size Fit (Skroutz)"
+msgstr "Εφαρμογή Μεγέθους (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_size
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_size
+msgid "Size(s) (Skroutz)"
+msgstr "Μέγεθος/η (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__code
+msgid "Skroutz Code"
+msgstr "Κωδικός Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_skroutz_id
+msgid "Skroutz Customer ID"
+msgstr "ID Πελάτη Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__skroutz_line_id
+msgid "Skroutz Line ID"
+msgstr "ID Γραμμής Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model,name:odoo_skroutz_connector.model_skroutz_order
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Skroutz Order"
+msgstr "Παραγγελία Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model,name:odoo_skroutz_connector.model_skroutz_order_line
+msgid "Skroutz Order Line"
+msgstr "Γραμμή Παραγγελίας Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.actions.act_window,name:odoo_skroutz_connector.action_skroutz_orders
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_list
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "Skroutz Orders"
+msgstr "Παραγγελίες Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_size_fit__slim
+msgid "Slim"
+msgstr "Λεπτό"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_season__spring
+msgid "Spring"
+msgstr "Άνοιξη"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__state
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_search
+msgid "State"
+msgstr "Νομός / Πολιτεία"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_street
+msgid "Street"
+msgstr "Οδός"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_street_number
+msgid "Street Number"
+msgstr "Αριθμός Οδού"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_season__summer
+msgid "Summer"
+msgstr "Καλοκαίρι"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "Sync from Skroutz"
+msgstr "Συγχρονισμός από Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__total_price
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_list
+msgid "Total"
+msgstr "Σύνολο"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__total_price
+msgid "Total Price"
+msgstr "Συνολική Τιμή"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_ship_wizard__tracking_codes
+msgid "Tracking Code(s)"
+msgstr "Κωδικός/οί Παρακολούθησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__courier_tracking_codes
+msgid "Tracking Codes"
+msgstr "Κωδικοί Παρακολούθησης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__unit_price
+msgid "Unit Price"
+msgstr "Τιμή Μονάδας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__unmatched_line_count
+msgid "Unmatched Lines"
+msgstr "Γραμμές Χωρίς Αντιστοίχιση"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_res_config_settings__skroutz_webhook_secret
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Webhook Secret"
+msgstr "Μυστικό Webhook"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_size_fit__wide
+msgid "Wide"
+msgstr "Φαρδύ"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__product_template__skroutz_season__winter
+msgid "Winter"
+msgstr "Χειμώνας"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields.selection,name:odoo_skroutz_connector.selection__skroutz_reject_wizard__rejection_reason__wrong_price
+msgid "Wrong Price"
+msgstr "Λάθος Τιμή"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "XML Feed"
+msgstr "XML Feed"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Your Skroutz API token"
+msgstr "Το διακριτικό API (token) του Skroutz"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_zip
+msgid "ZIP"
+msgstr "Τ.Κ."

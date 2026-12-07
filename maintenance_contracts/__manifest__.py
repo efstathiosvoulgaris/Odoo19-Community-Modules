@@ -1,6 +1,6 @@
 {
     'name': 'Συμβόλαια Συντήρησης',
-    'version': '1.1',
+    'version': '1.2',
     'category': 'Sales',
     'summary': 'Yearly maintenance contracts: expiry reminders, renewal, draft invoice',
     'description': (

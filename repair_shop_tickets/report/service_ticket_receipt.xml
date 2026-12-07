@@ -76,7 +76,7 @@
                                     <t t-else="">Date</t>
                                 </td>
                                 <td style="text-align: right;">
-                                    <t t-esc="o.create_date.strftime('%d/%m/%Y %H:%M') if o.create_date else ''"/>
+                                    <t t-out="o.create_date" t-options="{'widget': 'datetime', 'format': 'dd/MM/yyyy HH:mm'}"/>
                                 </td>
                             </tr>
                             <tr>
@@ -191,8 +191,8 @@
                                     <tr>
                                         <td style="padding: 1mm 0;"><t t-esc="line.name or line.product_id.name"/></td>
                                         <td style="text-align: center;"><t t-esc="int(line.quantity) if line.quantity == int(line.quantity) else '%.1f' % line.quantity"/></td>
-                                        <td style="text-align: right;"><t t-esc="'%.2f' % line.price_unit"/></td>
-                                        <td style="text-align: right;"><t t-esc="'%.2f' % line.price_subtotal"/></td>
+                                        <td style="text-align: right;"><t t-out="line.price_unit" t-options="{'widget': 'float', 'precision': 2}"/></td>
+                                        <td style="text-align: right;"><t t-out="line.price_subtotal" t-options="{'widget': 'float', 'precision': 2}"/></td>
                                     </tr>
                                 </t>
                             </table>
@@ -208,7 +208,7 @@
                                         <t t-if="is_greek">Υποσύνολο Ανταλλακτικών</t>
                                         <t t-else="">Parts Subtotal</t>
                                     </td>
-                                    <td style="text-align: right;"><t t-esc="'%.2f' % parts_total"/></td>
+                                    <td style="text-align: right;"><t t-out="parts_total" t-options="{'widget': 'float', 'precision': 2}"/></td>
                                 </tr>
                             </t>
                             <t t-if="o.labor_price">
@@ -217,18 +217,18 @@
                                         <t t-if="is_greek">Εργασία</t>
                                         <t t-else="">Labor</t>
                                     </td>
-                                    <td style="text-align: right;"><t t-esc="'%.2f' % o.labor_price"/></td>
+                                    <td style="text-align: right;"><t t-out="o.labor_price" t-options="{'widget': 'float', 'precision': 2}"/></td>
                                 </tr>
                             </t>
                         </table>
                         <table t-if="not prices_gross" style="width: 100%; font-size: 9pt; border-top: 1px dashed #000; margin-top: 1mm; padding-top: 1mm;">
                             <tr>
                                 <td><t t-if="is_greek">Καθαρή αξία</t><t t-else="">Net</t></td>
-                                <td style="text-align: right;">&#8364;<t t-esc="'%.2f' % amounts['net']"/></td>
+                                <td style="text-align: right;">&#8364;<t t-out="amounts['net']" t-options="{'widget': 'float', 'precision': 2}"/></td>
                             </tr>
                             <tr>
                                 <td><t t-if="is_greek">ΦΠΑ</t><t t-else="">VAT</t></td>
-                                <td style="text-align: right;">&#8364;<t t-esc="'%.2f' % amounts['vat']"/></td>
+                                <td style="text-align: right;">&#8364;<t t-out="amounts['vat']" t-options="{'widget': 'float', 'precision': 2}"/></td>
                             </tr>
                         </table>
                         <table style="width: 100%; font-size: 11pt; font-weight: bold; border-top: 1px dashed #000; margin-top: 1mm; padding-top: 1mm;">
@@ -238,7 +238,7 @@
                                     <t t-else="">TOTAL (incl. VAT)</t>
                                 </td>
                                 <td style="text-align: right;">
-                                    &#8364;<t t-esc="'%.2f' % amounts['gross']"/>
+                                    &#8364;<t t-out="amounts['gross']" t-options="{'widget': 'float', 'precision': 2}"/>
                                 </td>
                             </tr>
                         </table>

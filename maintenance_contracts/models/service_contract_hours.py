@@ -10,7 +10,7 @@ class ServiceContractHours(models.Model):
         'service.contract', string='Συμβόλαιο', required=True,
         ondelete='cascade', index=True)
     partner_id = fields.Many2one(related='contract_id.partner_id', string='Πελάτης')
-    company_id = fields.Many2one(related='contract_id.company_id', store=True)
+    company_id = fields.Many2one(related='contract_id.company_id', string='Εταιρεία', store=True)
     date = fields.Date(string='Ημερομηνία', required=True,
                        default=fields.Date.context_today)
     user_id = fields.Many2one(
