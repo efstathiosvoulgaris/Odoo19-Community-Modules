@@ -768,3 +768,244 @@ msgstr "Το διακριτικό API (token) του Skroutz"
 #: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__ship_zip
 msgid "ZIP"
 msgstr "Τ.Κ."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "<small>Webhook URL: <code>/skroutz/webhook/&lt;secret&gt;</code></small>"
+msgstr "<small>URL webhook: <code>/skroutz/webhook/&lt;secret&gt;</code></small>"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "<span class=\"o_stat_text\">Sale Order</span>"
+msgstr "<span class=\"o_stat_text\">Παραγγελία Πώλησης</span>"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.product_template_form_view_skroutz
+msgid "<strong>Feed inclusion:</strong>\n                        This product is included in the Skroutz feed when it is\n                        <strong>published on the website</strong> and has a\n                        <strong>non-empty MPN</strong> set above."
+msgstr "<strong>Συμμετοχή στο feed:</strong>\n                        Το προϊόν μπαίνει στο feed του Skroutz όταν είναι\n                        <strong>δημοσιευμένο στο website</strong> και έχει\n                        <strong>συμπληρωμένο MPN</strong> παραπάνω."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_needaction
+msgid "Action Needed"
+msgstr "Απαιτείται ενέργεια"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_markup_value
+msgid "Added to every feed price (VAT included). 0 = no markup."
+msgstr "Προστίθεται σε κάθε τιμή του feed (με ΦΠΑ). 0 = χωρίς προσαύξηση."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Added to every price in the feed (VAT included). 0 = no markup. Exclude single products with the No Markup box on their Skroutz tab."
+msgstr "Προστίθεται σε κάθε τιμή του feed (με ΦΠΑ). 0 = χωρίς προσαύξηση. Μεμονωμένα προϊόντα εξαιρούνται από το πλαίσιο «Χωρίς προσαύξηση» στην καρτέλα Skroutz."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_season
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_season
+msgid "Applicable to fashion and seasonal items."
+msgstr "Ισχύει για είδη μόδας και εποχικά."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_default_availability
+msgid "Availability shown for products with 0 stock quantity."
+msgstr "Διαθεσιμότητα που εμφανίζεται για προϊόντα με 0 απόθεμα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_accept_wizard__accept_options_hint
+msgid "Available Options"
+msgstr "Διαθέσιμες επιλογές"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Bearer token from your Skroutz merchant panel (Merchants > Services > Skroutz Marketplace). One token per shop."
+msgstr "Bearer token από το πάνελ εμπόρου του Skroutz (Merchants > Services > Skroutz Marketplace). Ένα token ανά κατάστημα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_api_token
+msgid "Bearer token generated from your Skroutz merchant panel (Merchants > Services > Skroutz Marketplace)."
+msgstr "Bearer token από το πάνελ εμπόρου του Skroutz (Merchants > Services > Skroutz Marketplace)."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_size
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_size
+msgid "Comma-separated list of available sizes, e.g. \"S,M,L,XL\" or \"38,39,40\". Required for fashion and footwear categories."
+msgstr "Λίστα διαθέσιμων μεγεθών χωρισμένη με κόμμα, π.χ. \"S,M,L,XL\" ή \"38,39,40\". Απαιτείται για ρούχα και υποδήματα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_skroutz_ship_wizard__courier
+msgid "Courier used for this shipment (FBM orders only)."
+msgstr "Courier αυτής της αποστολής (μόνο παραγγελίες FBM)."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__customer_email
+msgid "Email"
+msgstr "Email"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_skroutz_ship_wizard__tracking_codes
+msgid "Enter one or more tracking codes separated by commas."
+msgstr "Γράψτε έναν ή περισσότερους κωδικούς παρακολούθησης χωρισμένους με κόμμα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_size_fit
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_size_fit
+msgid "Fit type. Applicable to fashion/apparel items."
+msgstr "Εφαρμογή (fit). Ισχύει για ρούχα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_shipping_cost
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_shipping_cost
+msgid "Fixed shipping cost for this product. Leave 0 for free shipping."
+msgstr "Σταθερά μεταφορικά για αυτό το προϊόν. Αφήστε 0 για δωρεάν μεταφορικά."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_follower_ids
+msgid "Followers"
+msgstr "Ακόλουθοι"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Ακόλουθοι (Επαφές)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_category_path
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_category_path
+msgid "Full category breadcrumb path for Skroutz XML."
+msgstr "Πλήρης διαδρομή κατηγορίας για το XML του Skroutz."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__has_message
+msgid "Has Message"
+msgstr "Έχει μήνυμα"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_include_zero_stock
+msgid "If enabled, products with 0 stock are still included in the feed with quantity=0. Skroutz recommends keeping them for reactivation."
+msgstr "Αν ενεργοποιηθεί, τα προϊόντα με 0 απόθεμα μένουν στο feed με ποσότητα 0. Το Skroutz το προτείνει για αυτόματη επανενεργοποίηση."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_is_follower
+msgid "Is Follower"
+msgstr "Είναι ακόλουθος"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Keep products with 0 stock in the feed. Skroutz recommends this so products reactivate automatically when stock returns."
+msgstr "Τα προϊόντα με 0 απόθεμα μένουν στο feed. Το Skroutz το προτείνει ώστε να ενεργοποιούνται αυτόματα όταν επανέλθει το απόθεμα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_skroutz_order__unmatched_line_count
+msgid "Lines with no Odoo product. No sale order is created until each one is matched by hand."
+msgstr "Γραμμές χωρίς προϊόν Odoo. Δεν δημιουργείται παραγγελία πώλησης μέχρι να αντιστοιχιστεί η καθεμία χειροκίνητα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_mpn
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_mpn
+msgid "MPN (Skroutz)"
+msgstr "MPN (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order_line__shop_uid
+msgid "MPN / Shop UID"
+msgstr "MPN / Κωδικός καταστήματος"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_mpn
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_mpn
+msgid "Manufacturer Part Number sent to Skroutz. Required for feed inclusion."
+msgstr "Κωδικός κατασκευαστή (MPN) που στέλνεται στο Skroutz. Απαιτείται για να μπει το προϊόν στο feed."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_outlet
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_outlet
+msgid "Mark this product as an outlet item on Skroutz."
+msgstr "Σήμανση του προϊόντος ως outlet στο Skroutz."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_has_error
+msgid "Message Delivery error"
+msgstr "Σφάλμα παράδοσης μηνύματος"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__message_ids
+msgid "Messages"
+msgstr "Μηνύματα"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.actions.act_window,help:odoo_skroutz_connector.action_skroutz_orders
+msgid "No Skroutz orders yet."
+msgstr "Δεν υπάρχουν ακόμα παραγγελίες Skroutz."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Optional secret token appended to the feed URL (?token=...). Leave empty to disable protection."
+msgstr "Προαιρετικό μυστικό token στο URL του feed (?token=...). Αφήστε κενό για να μην υπάρχει προστασία."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_feed_token
+msgid "Optional secret token to protect the feed URL. Access: /skroutz/feed?token=YOUR_TOKEN"
+msgstr "Προαιρετικό μυστικό token για προστασία του URL του feed. Πρόσβαση: /skroutz/feed?token=TO_TOKEN_SAS"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.actions.act_window,help:odoo_skroutz_connector.action_skroutz_orders
+msgid "Orders appear here automatically when Skroutz sends a webhook notification\n                to <code>/skroutz/webhook</code>."
+msgstr "Οι παραγγελίες εμφανίζονται εδώ αυτόματα όταν το Skroutz στέλνει ειδοποίηση webhook\n                στο <code>/skroutz/webhook</code>."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_product__skroutz_outlet
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_product_template__skroutz_outlet
+msgid "Outlet (Skroutz)"
+msgstr "Outlet (Skroutz)"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_color
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_color
+msgid "Product color as shown in product image. Required for fashion categories."
+msgstr "Χρώμα προϊόντος όπως φαίνεται στη φωτογραφία. Απαιτείται για ρούχα."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_markup_excluded_categ_ids
+msgid "Products in these categories (and their subcategories) keep their normal price."
+msgstr "Τα προϊόντα αυτών των κατηγοριών (και των υποκατηγοριών τους) κρατούν την κανονική τους τιμή."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "Required secret token embedded in the webhook URL. Register the full URL (including the secret) in your Skroutz merchant panel. Skroutz does not sign webhook requests, so the URL token is the only authentication."
+msgstr "Υποχρεωτικό μυστικό token μέσα στο URL του webhook. Καταχωρίστε ολόκληρο το URL (με το μυστικό) στο πάνελ εμπόρου του Skroutz. Το Skroutz δεν υπογράφει τα webhooks, άρα το token του URL είναι η μόνη επαλήθευση."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_res_config_settings__skroutz_webhook_secret
+msgid "Required. Secret token embedded in the webhook URL: /skroutz/webhook/<secret>. Register the full URL (including the secret) in your Skroutz merchant panel. Skroutz does not sign webhook requests, so the URL token is the authentication. While it is empty, every webhook call is refused."
+msgstr "Υποχρεωτικό. Μυστικό token μέσα στο URL του webhook: /skroutz/webhook/<secret>. Καταχωρίστε ολόκληρο το URL (με το μυστικό) στο πάνελ εμπόρου του Skroutz. Το Skroutz δεν υπογράφει τα webhooks, άρα το token του URL είναι η επαλήθευση. Όσο είναι κενό, κάθε κλήση webhook απορρίπτεται."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,field_description:odoo_skroutz_connector.field_skroutz_order__activity_user_id
+msgid "Responsible User"
+msgstr "Υπεύθυνος χρήστης"
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_product__skroutz_no_markup
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_product_template__skroutz_no_markup
+msgid "Send this product at its normal price, without the feed markup set in Settings > Skroutz."
+msgstr "Το προϊόν στέλνεται στην κανονική του τιμή, χωρίς την προσαύξηση του feed (Ρυθμίσεις > Skroutz)."
+
+#. module: odoo_skroutz_connector
+#: model:ir.model.fields,help:odoo_skroutz_connector.field_skroutz_order__payment_cost
+msgid "Total of Skroutz fees on this order (handling, installments, etc.)."
+msgstr "Σύνολο χρεώσεων Skroutz στην παραγγελία (διαχείριση, δόσεις κ.λπ.)."
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.res_config_settings_view_form_skroutz
+msgid "XML Feed"
+msgstr "XML Feed"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_ship_wizard_view_form
+msgid "e.g. 224085551 or 111,222"
+msgstr "π.χ. 224085551 ή 111,222"
+
+#. module: odoo_skroutz_connector
+#: model_terms:ir.ui.view,arch_db:odoo_skroutz_connector.skroutz_order_view_form
+msgid "line(s) matched no Odoo product. Set the product on each\n                        line below, then create the sale order."
+msgstr "γραμμή(ές) δεν αντιστοιχίστηκαν σε προϊόν Odoo. Ορίστε το προϊόν σε κάθε\n                        γραμμή παρακάτω και μετά δημιουργήστε την παραγγελία πώλησης."
