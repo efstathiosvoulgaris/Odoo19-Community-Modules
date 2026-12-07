@@ -1262,3 +1262,33 @@ msgstr "Λογαριασμοί Προμηθευτών"
 #: model:ir.model.fields,field_description:account.field_account_merge_wizard_line__wizard_id
 msgid "Wizard"
 msgstr "Οδηγός"
+
+#. module: account
+#: model:ir.model.fields,field_description:account.field_account_bank_statement_line__payment_state
+#: model:ir.model.fields,field_description:account.field_account_invoice_report__payment_state
+#: model:ir.model.fields,field_description:account.field_account_move__payment_state
+msgid "Payment Status"
+msgstr "Κατάσταση πληρωμής"
+
+#. module: account
+#: model:ir.model.fields,field_description:account.field_product_product__supplier_taxes_id
+#: model:ir.model.fields,field_description:account.field_product_template__supplier_taxes_id
+msgid "Purchase Taxes"
+msgstr "Φόροι αγορών"
+
+#. module: account
+#: model:ir.model.fields,field_description:account.field_account_bank_statement_line__partner_bank_id
+#: model:ir.model.fields,field_description:account.field_account_move__partner_bank_id
+msgid "Recipient Bank"
+msgstr "Τράπεζα παραλήπτη"
+
+#. module: account
+#: model:ir.model.fields,field_description:account.field_product_product__taxes_id
+#: model:ir.model.fields,field_description:account.field_product_template__taxes_id
+msgid "Sales Taxes"
+msgstr "Φόροι πωλήσεων"
+
+#. module: account
+#: model:ir.actions.server,name:account.action_move_switch_move_type
+msgid "Switch into invoice/credit note"
+msgstr "Αλλαγή σε τιμολόγιο/πιστωτικό"

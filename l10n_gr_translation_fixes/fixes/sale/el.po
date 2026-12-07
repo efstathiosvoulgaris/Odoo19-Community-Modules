@@ -397,3 +397,8 @@ msgstr "Ακύρωση Συναλλαγής"
 #: model:ir.model.fields,field_description:sale.field_res_config_settings__module_delivery_bpost
 msgid "bpost Connector"
 msgstr "Διασύνδεση bpost"
+
+#. module: sale
+#: model:ir.model.fields,field_description:sale.field_sale_order__validity_date
+msgid "Expiration"
+msgstr "Λήξη"

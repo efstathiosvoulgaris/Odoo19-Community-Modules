@@ -263,3 +263,13 @@ msgstr "Προβολή Μεταδεδομένων"
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "package"
 msgstr "συσκευασία"
+
+#. module: web
+#: code:addons/web/static/src/views/fields/relational_utils.js:0
+msgid "Create and edit..."
+msgstr "Δημιουργία και επεξεργασία..."
+
+#. module: web
+#: code:addons/web/static/src/views/fields/relational_utils.js:0
+msgid "Search more..."
+msgstr "Αναζήτηση περισσότερων..."
