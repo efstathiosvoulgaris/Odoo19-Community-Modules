@@ -88,17 +88,7 @@ class DeliveryCarrier(models.Model):
         if len(lockers) < 20 and len(zip_code) >= 3:
             lockers |= Locker.search([('zip', '=like', zip_code[:3] + '%'), ('id', 'not in', lockers.ids)],
                                      limit=20 - len(lockers))
-        return [{
-            'id': locker.id,
-            'name': locker.name,
-            'street': locker.street or '',
-            'city': locker.city or '',
-            'zip_code': locker.zip or '',
-            'country_code': 'GR',
-            'latitude': locker.latitude,
-            'longitude': locker.longitude,
-            'additional_data': {'note': locker.note or ''},
-        } for locker in lockers[:20]]
+        return [locker._pickup_location_data() for locker in lockers[:20]]
 
     # ── helpers ──────────────────────────────────────────────────────────────
 
@@ -133,7 +123,7 @@ class DeliveryCarrier(models.Model):
             locker = self.env['courier.boxnow.locker'].browse(locker_id).exists() if locker_id else False
             if not locker:
                 raise UserError(_('Η παραγγελία δεν έχει locker BOX NOW. Διαλέξτε locker: '
-                                  '«Νέο Voucher» από την παράδοση.'))
+                                  '«Δημιουργία Voucher» από την παράδοση.'))
         # A locker order ships to the customer, not to the locker's address.
         partner = order.partner_id if locker else picking.partner_id
         Voucher = self.env['courier.voucher']

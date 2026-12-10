@@ -1,6 +1,6 @@
 {
     'name': 'Courier Vouchers',
-    'version': '1.7',
+    'version': '1.9',
     'category': 'Inventory/Delivery',
     'summary': 'Courier vouchers from delivery orders or standalone',
     'description': (
@@ -11,6 +11,16 @@
         '\n'
         'Changelog\n'
         '---------\n'
+        '1.9 — BOX NOW: πεδίο «Locker BOX NOW» στην παραγγελία (back-office), ώστε να βγαίνει\n'
+        'αυτόματα το voucher στην επικύρωση της παράδοσης (γράφει το ίδιο pickup_location_data\n'
+        'με τον επιλογέα του eShop)· τα σφάλματα του BOX NOW (P4xx) εμφανίζονται στα ελληνικά.\n'
+        '\n'
+        '1.8 — BOX NOW: το Warehouse ID (προέλευση, προεπιλογή 2 = AnyAPM) είναι πεδίο\n'
+        'του λογαριασμού αντί για σταθερά στον κώδικα· ο επιλογέας locker στο checkout δεν\n'
+        'σπάει πια (το opening_hours που περιμένει ο πυρήνας)· το voucher από την\n'
+        'παράδοση παίρνει τον λογαριασμό του τρόπου αποστολής· το μήνυμα για locker\n'
+        'δείχνει το σωστό κουμπί.\n'
+        '\n'
         '1.7 — Το κινητό του παραλήπτη διαβάζεται από το πεδίο «Κινητό» της επαφής (kinito)·\n'
         'παραδομένο voucher μένει ενεργό (δεν δημιουργείται δεύτερο στην παράδοση).\n'
         '\n'

@@ -19,7 +19,6 @@ from odoo.exceptions import UserError
 _logger = logging.getLogger(__name__)
 
 BOXNOW_TIMEOUT = 60
-BOXNOW_ANYAPM_ID = '2'
 # Locations (lockers) have their own host, per environment (manual §3.2/3.3).
 BOXNOW_LOCATION_API = {
     True: 'https://locationapi-stage.boxnow.gr/api/v1',
@@ -32,6 +31,25 @@ BOXNOW_STATES = {
     'cancelled': 'cancelled',
 }
 COMPARTMENT_SIZES = [('1', 'Μικρό'), ('2', 'Μεσαίο'), ('3', 'Μεγάλο')]
+# Error codes of the manual (§ errors) in plain Greek. Shown only in the
+# back office: the storefront never calls the Partner API.
+BOXNOW_ERRORS = {
+    'P400': 'Μη έγκυρα δεδομένα αιτήματος.',
+    'P401': 'Μη έγκυρο σημείο προέλευσης: ελέγξτε το Warehouse ID του λογαριασμού.',
+    'P402': 'Μη έγκυρο locker προορισμού: διαλέξτε άλλο ή πατήστε «Ενημέρωση Lockers» στον λογαριασμό.',
+    'P405': 'Μη έγκυρο τηλέφωνο παραλήπτη ή αποστολέα: θέλει διεθνή μορφή, π.χ. +30 69… .',
+    'C404': 'Μη έγκυρο τηλέφωνο: θέλει διεθνή μορφή, π.χ. +30 69… .',
+    'P406': 'Μη έγκυρο μέγεθος θυρίδας: επιτρέπονται Μικρό, Μεσαίο, Μεγάλο.',
+    'P409': 'Μη έγκυρος delivery partner.',
+    'P410': 'Υπάρχει ήδη αίτημα για αυτόν τον αριθμό παραγγελίας στο BOX NOW.',
+    'P411': 'Ο λογαριασμός δεν έχει δικαίωμα αντικαταβολής (BOX NOW PAY ON THE GO): '
+            'στείλτε προπληρωμένο ή ζητήστε ενεργοποίηση από το BOX NOW.',
+    'P415': 'Δεν επιτρέπεται παράδοση σε διεύθυνση.',
+    'P416': 'Δεν επιτρέπεται αντικαταβολή σε παράδοση σε διεύθυνση.',
+    'P420': 'Το δέμα δεν μπορεί να ακυρωθεί: ακυρώνονται μόνο νέα, μη παραδομένα δέματα.',
+    'P421': 'Μη έγκυρο βάρος δέματος.',
+    'P424': 'Μη έγκυρη μορφή περιοχής.',
+}
 
 
 def _intl_phone(number):
@@ -72,6 +90,24 @@ class CourierBoxnowLocker(models.Model):
             locker.display_name = ' — '.join(filter(None, (
                 locker.zip, locker.name, locker.street)))
 
+    def _pickup_location_data(self):
+        """The dict Odoo's pickup-location picker stores on the order
+        (sale.order.pickup_location_data); same shape in the shop and back office."""
+        self.ensure_one()
+        return {
+            'id': self.id,
+            'name': self.name,
+            'street': self.street or '',
+            'city': self.city or '',
+            'zip_code': self.zip or '',
+            'country_code': 'GR',
+            'latitude': self.latitude,
+            'longitude': self.longitude,
+            'additional_data': {'note': self.note or ''},
+            # The core picker iterates it; lockers are 24/7 and we store no hours.
+            'opening_hours': {},
+        }
+
     @api.model
     def _boxnow_upsert(self, data):
         """Find or create a locker from a BOX NOW location payload."""
@@ -108,6 +144,10 @@ class CourierAccount(models.Model):
     boxnow_sandbox = fields.Boolean(
         string='Δοκιμαστικό (Sandbox)', default=True,
         help='Stage περιβάλλον του BOX NOW: τα δέματα δεν είναι πραγματικά.')
+    boxnow_warehouse_id = fields.Char(
+        string='Warehouse ID', default='2', required=True,
+        help='Ο κωδικός προέλευσης (origin) του BOX NOW. «2» = AnyAPM: αφήνετε τα δέματα '
+             'σε οποιοδήποτε locker. Ίδιο στο Stage και στην Παραγωγή.')
     boxnow_default_compartment_size = fields.Selection(
         COMPARTMENT_SIZES, string='Προεπιλεγμένο Μέγεθος Θυρίδας', default='1',
         help='Προτείνεται σε κάθε νέο voucher· αλλάζει ανά voucher.')
@@ -176,14 +216,16 @@ class CourierAccount(models.Model):
 
     @staticmethod
     def _boxnow_error_text(resp):
-        """«P410 Order number conflict …» when the body carries a code."""
+        """«P410 …» in Greek for known codes, else the code and message as sent."""
         try:
             body = resp.json()
         except ValueError:
             return f'HTTP {resp.status_code}: {resp.text[:300]}'
         if isinstance(body, dict):
-            code = body.get('code') or ''
+            code = str(body.get('code') or '').strip().upper()
             message = body.get('message') or body.get('title') or body.get('detail') or ''
+            if code in BOXNOW_ERRORS:
+                return f'{code} {BOXNOW_ERRORS[code]}'
             if code or message:
                 return f'{code} {message}'.strip()
         return f'HTTP {resp.status_code}: {str(body)[:300]}'
@@ -256,7 +298,7 @@ class CourierAccount(models.Model):
                 'contactNumber': _intl_phone(self.company_id.phone),
                 'contactEmail': self.company_id.email,
                 'contactName': self.sender_name,
-                'locationId': BOXNOW_ANYAPM_ID,
+                'locationId': self.boxnow_warehouse_id.strip(),
             },
             'destination': {
                 'contactNumber': _intl_phone(voucher.mobile),

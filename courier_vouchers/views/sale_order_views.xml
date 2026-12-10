@@ -7,6 +7,10 @@
         <field name="arch" type="xml">
             <xpath expr="//field[@name='payment_term_id']" position="after">
                 <field name="courier_cod"/>
+                <field name="courier_is_boxnow" invisible="1"/>
+                <field name="boxnow_locker_id" invisible="not courier_is_boxnow"
+                       readonly="state not in ('draft', 'sent')"
+                       options="{'no_create': True, 'no_open': True}"/>
             </xpath>
         </field>
     </record>

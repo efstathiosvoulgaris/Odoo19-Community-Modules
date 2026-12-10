@@ -21,6 +21,8 @@ class StockPicking(models.Model):
             'default_weight': max(self.weight or 0.0, 0.5),
             'default_reference': self.sale_id.name or self.name,
         }
+        if self.carrier_id.courier_account_id:
+            defaults['default_account_id'] = self.carrier_id.courier_account_id.id
         if self.sale_id.courier_cod:
             defaults['default_cod_amount'] = self.sale_id._courier_cod_amount(self.company_id)
         return defaults
