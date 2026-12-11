@@ -2,10 +2,11 @@
     'name': 'SKARLAS Website',
     'summary': 'Website design for eskarlas.gr',
     'category': 'Website',
-    'version': '19.0.1.0.3',
+    'version': '19.0.1.0.4',
     'author': 'eskarlas.gr',
     'license': 'LGPL-3',
     'depends': ['website'],
+    'post_init_hook': 'post_init_hook',
     'data': [
         'views/customizations.xml',
         'views/redirects.xml',
