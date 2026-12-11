@@ -95,3 +95,78 @@ msgstr "Ταξινόμηση"
 #: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
 msgid "<i class=\"fa fa-fw fa-shopping-cart o_not-animable\" role=\"presentation\"/>\n                    <span class=\"o_label small ms-1\">Add to Cart</span>"
 msgstr "<i class=\"fa fa-fw fa-shopping-cart o_not-animable\" role=\"presentation\"/>\n                    <span class=\"o_label small ms-1\">Προσθήκη στο καλάθι</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cta_wrapper
+msgid "<i class=\"fa fa-shopping-cart me-2\"/>\n                    Add to cart"
+msgstr "<i class=\"fa fa-shopping-cart me-2\"/>\n                    Προσθήκη στο καλάθι"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.suggested_products_list
+msgid "<i class=\"d-md-none fa fa-shopping-cart\" role=\"presentation\"/>\n                                    <span class=\"d-none d-md-inline\">Add to cart</span>"
+msgstr "<i class=\"d-md-none fa fa-shopping-cart\" role=\"presentation\"/>\n                                    <span class=\"d-none d-md-inline\">Προσθήκη στο καλάθι</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"fa fa-pencil me-1\"/>Edit"
+msgstr "<i class=\"fa fa-pencil me-1\"/>Επεξεργασία"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_on_checkout
+msgid "Delivery &amp; Billing"
+msgstr "Παράδοση &amp; Τιμολόγηση"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address
+msgid "Edit address"
+msgstr "Επεξεργασία διεύθυνσης"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.navigation_buttons
+msgid "<i class=\"fa fa-angle-left me-2 fw-light\"/>\n                    Continue shopping"
+msgstr "<i class=\"fa fa-angle-left me-2 fw-light\"/>\n                    Συνέχεια αγορών"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.payment
+msgid "Shop - Select Payment Method"
+msgstr "Κατάστημα - Επιλογή τρόπου πληρωμής"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.billing_address_list
+msgid "Billing address"
+msgstr "Διεύθυνση τιμολόγησης"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.billing_address_list
+msgid "<span name=\"use_delivery_as_billing_text\">\n                        Same as delivery address\n                    </span>"
+msgstr "<span name=\"use_delivery_as_billing_text\">\n                        Ίδια με τη διεύθυνση παράδοσης\n                    </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_address_list
+msgid "Delivery address"
+msgstr "Διεύθυνση παράδοσης"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_form
+msgid "Delivery method"
+msgstr "Τρόπος παράδοσης"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_form
+msgid "<strong>No suitable delivery method could be found.</strong>"
+msgstr "<strong>Δεν βρέθηκε κατάλληλος τρόπος παράδοσης.</strong>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.total
+msgid "Price will be updated after choosing a delivery method"
+msgstr "Η τιμή θα ενημερωθεί μετά την επιλογή τρόπου παράδοσης"
+
+#. module: website_sale
+#: model:website.checkout.step,back_button_label:website_sale.checkout_step_cart
+msgid "Back to cart"
+msgstr "Πίσω στο καλάθι"
+
+#. module: website_sale
+#: model:website.checkout.step,back_button_label:website_sale.checkout_step_extra
+msgid "Back to extra info"
+msgstr "Πίσω στις επιπλέον πληροφορίες"

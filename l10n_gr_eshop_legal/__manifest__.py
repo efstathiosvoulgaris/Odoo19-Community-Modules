@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Greek eShop: Legal Pages',
-    'version': '1.2',
+    'version': '1.3',
     'category': 'Website/Website',
     'summary': 'Terms of use, privacy, returns and shipping pages for a Greek eShop, filled from the company data',
     'description': (
@@ -21,7 +21,8 @@
         '* 1.1 — Checkout «I agree to the terms» checkbox (Greek), legal links in the footer, '
         'cookie bar switched on (Odoo creates its /cookie-policy page).\n'
         '* 1.2 — Checkout address: phone asked as mobile, tax office (Δ.Ο.Υ.) field for invoices; '
-        'shipping link on the product page.'
+        'shipping link on the product page.\n'
+        '* 1.3 — Cookie bar links to the Greek privacy page.'
     ),
     'author': 'Efstathios Voulgaris',
     'publisher': 'Efstathios Voulgaris',

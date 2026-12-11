@@ -26,3 +26,23 @@ msgstr "Οδός και αριθμός"
 #: model_terms:ir.ui.view,arch_db:portal.address_form_fields
 msgid "Your name"
 msgstr "Το όνομά σας"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_management
+msgid "Billing address"
+msgstr "Διεύθυνση τιμολόγησης"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_management
+msgid "Delivery address"
+msgstr "Διεύθυνση παράδοσης"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.my_addresses
+msgid "Same as delivery address"
+msgstr "Ίδια με τη διεύθυνση παράδοσης"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_card
+msgid "Billing Address"
+msgstr "Διεύθυνση τιμολόγησης"

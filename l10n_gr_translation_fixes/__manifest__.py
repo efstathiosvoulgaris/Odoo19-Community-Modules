@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Greek Translation Fixes',
-    'version': '1.4',
+    'version': '1.6',
     'category': 'Localization',
     'summary': 'Curated el_GR translation overrides, auto-deployed into core modules via i18n_extra',
     'description': (
@@ -20,6 +20,8 @@
         'the service after updating this module.\n\n'
         'Changelog\n'
         '---------\n'
+        '* 1.5 — Checkout and cookie bar in Greek: delivery/billing address blocks, buttons, '
+        'page titles, product-page «Add to cart».\n'
         '* 1.4 — eShop checkout in Greek: cart, shop sorting, address form, pickup point '
         'picker, cash-on-delivery message (website_sale, portal, delivery, wishlist, '
         'comparison, website). Also reloads the shop modules\' Greek terms in every database.\n'

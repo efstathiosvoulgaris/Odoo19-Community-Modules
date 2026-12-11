@@ -33,6 +33,14 @@
         </xpath>
     </template>
 
+    <!-- Core's /cookie-policy page is a long English text; the cookies section of our
+         Greek privacy page covers it. -->
+    <template id="cookies_bar_policy_link" inherit_id="website.cookies_bar" name="Cookie bar: Greek policy link">
+        <xpath expr="//a[@href='/cookie-policy']" position="attributes">
+            <attribute name="href">/politiki-aporritou</attribute>
+        </xpath>
+    </template>
+
     <!-- priority 20: after website.footer_copyright_company_name (15), which replaces the span. -->
     <template id="footer_legal_links" inherit_id="website.layout" priority="20"
               name="Footer legal links">
