@@ -2,16 +2,19 @@
     'name': 'SKARLAS Website',
     'summary': 'Website design for eskarlas.gr',
     'category': 'Website',
-    'version': '19.0.1.0.1',
+    'version': '19.0.1.0.3',
     'author': 'eskarlas.gr',
     'license': 'LGPL-3',
     'depends': ['website'],
     'data': [
         'views/customizations.xml',
+        'views/redirects.xml',
         'views/pages/home.xml',
         'views/pages/services.xml',
         'views/pages/digitalsignature.xml',
         'views/pages/contact.xml',
+        'views/pages/rma.xml',
+        'views/pages/payment.xml',
     ],
     'assets': {
         'web._assets_primary_variables': [

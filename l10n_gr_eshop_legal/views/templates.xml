@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="accept_terms_greek" inherit_id="website_sale.accept_terms_and_conditions"
+              name="Terms checkbox in Greek">
+        <xpath expr="//label[@for='website_sale_tc_checkbox']" position="replace">
+            <label for="website_sale_tc_checkbox" class="form-check-label">
+                Διάβασα και αποδέχομαι τους <a target="_BLANK" href="/terms">Όρους Χρήσης και Πώλησης</a>
+            </label>
+        </xpath>
+    </template>
+
+    <!-- Checkout address: BOX NOW and couriers text the customer, so ask for a mobile;
+         invoices need the tax office next to the VAT number. -->
+    <template id="address_form_fields_greek" inherit_id="portal.address_form_fields"
+              name="Address form: mobile and tax office">
+        <xpath expr="//div[@id='div_phone']/label" position="replace">
+            <label class="col-form-label" for="o_phone">Κινητό τηλέφωνο</label>
+        </xpath>
+        <xpath expr="//div[@id='div_vat']" position="after">
+            <div id="div_doy" class="col-lg-6 mb-2">
+                <label class="col-form-label fw-normal label-optional" for="o_doy">Δ.Ο.Υ. (για τιμολόγιο)</label>
+                <input type="text" id="o_doy" name="doy" t-att-value="current_partner.doy"
+                       t-att-readonly="'1' if (not is_commercial_address) else None" class="form-control"/>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- The product page's terms line also points to shipping. -->
+    <template id="product_terms_shipping_link" inherit_id="website_sale.product_terms_and_conditions"
+              name="Product page: shipping link">
+        <xpath expr="//a[@href='/terms']" position="after">
+            · <a href="/apostoli-paradosi" class="text-muted"><u>Αποστολή και Παράδοση</u></a>
+        </xpath>
+    </template>
+
+    <!-- priority 20: after website.footer_copyright_company_name (15), which replaces the span. -->
+    <template id="footer_legal_links" inherit_id="website.layout" priority="20"
+              name="Footer legal links">
+        <xpath expr="//footer//span[hasclass('o_footer_copyright_name')]" position="after">
+            <span class="small me-2">
+                <a href="/terms">Όροι Χρήσης</a> ·
+                <a href="/politiki-aporritou">Πολιτική Απορρήτου</a> ·
+                <a href="/epistrofes-akyrosi">Επιστροφές</a> ·
+                <a href="/apostoli-paradosi">Αποστολή</a>
+            </span>
+        </xpath>
+    </template>
+</odoo>

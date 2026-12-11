@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo's shop and our services page link to /contactus; this site's contact page is /epikoinonia. -->
+    <record id="rewrite_contactus" model="website.rewrite">
+        <field name="name">/contactus → /epikoinonia</field>
+        <field name="url_from">/contactus</field>
+        <field name="url_to">/epikoinonia</field>
+        <field name="redirect_type">301</field>
+    </record>
+</odoo>

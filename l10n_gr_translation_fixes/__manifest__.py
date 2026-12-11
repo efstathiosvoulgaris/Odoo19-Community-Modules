@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Greek Translation Fixes',
-    'version': '1.3',
+    'version': '1.4',
     'category': 'Localization',
     'summary': 'Curated el_GR translation overrides, auto-deployed into core modules via i18n_extra',
     'description': (
@@ -20,6 +20,9 @@
         'the service after updating this module.\n\n'
         'Changelog\n'
         '---------\n'
+        '* 1.4 — eShop checkout in Greek: cart, shop sorting, address form, pickup point '
+        'picker, cash-on-delivery message (website_sale, portal, delivery, wishlist, '
+        'comparison, website). Also reloads the shop modules\' Greek terms in every database.\n'
         '* 1.1 — Set Greece vat_label to ΑΦΜ (was ΦΠΑ due to shared EU msgid).\n'
         '* 1.0 — Initial release: 676 corrections across 9 modules; unified '
         'terminology (Table=Τραπέζι, Floor=Αίθουσα, Bill=Λογαριασμός, '

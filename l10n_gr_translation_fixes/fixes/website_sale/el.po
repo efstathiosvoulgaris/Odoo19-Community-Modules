@@ -1,0 +1,97 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 19.0 el overrides\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: website_sale
+#: model:website.checkout.step,back_button_label:website_sale.checkout_step_delivery
+msgid "Back to address"
+msgstr "Πίσω στη διεύθυνση"
+
+#. module: website_sale
+#: model:website.checkout.step,main_button_label:website_sale.checkout_step_delivery
+msgid "Checkout"
+msgstr "Ολοκλήρωση αγοράς"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_on_checkout
+msgid "Deliver to pickup point"
+msgstr "Παράδοση σε σημείο παραλαβής"
+
+#. module: website_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/website_sale/models/website.py:0
+#: code:addons/website_sale/static/src/website_builder/shared.js:0
+msgid "Featured"
+msgstr "Προτεινόμενα"
+
+#. module: website_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/website_sale/models/website.py:0
+#: code:addons/website_sale/static/src/website_builder/shared.js:0
+msgid "Name (A-Z)"
+msgstr "Όνομα (Α-Ω)"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address
+msgid "New address"
+msgstr "Νέα διεύθυνση"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cart
+msgid "Order summary"
+msgstr "Σύνοψη παραγγελίας"
+
+#. module: website_sale
+#. odoo-javascript
+#: code:addons/website_sale/static/src/js/location_selector/location_selector_dialog/location_selector_dialog.js:0
+msgid "Pickup Location"
+msgstr "Σημείο παραλαβής"
+
+#. module: website_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/website_sale/models/website.py:0
+#: code:addons/website_sale/static/src/website_builder/shared.js:0
+msgid "Price - High to Low"
+msgstr "Τιμή: φθίνουσα"
+
+#. module: website_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/website_sale/models/website.py:0
+#: code:addons/website_sale/static/src/website_builder/shared.js:0
+msgid "Price - Low to High"
+msgstr "Τιμή: αύξουσα"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.quick_reorder_sidebar
+msgid "Quick reorder"
+msgstr "Γρήγορη επαναπαραγγελία"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_method
+msgid "Select a location"
+msgstr "Επιλογή σημείου"
+
+#. module: website_sale
+#. odoo-javascript
+#: code:addons/website_sale/static/src/website_builder/website_sale_show_empty_option.xml:0
+msgid "Shopping Cart"
+msgstr "Καλάθι αγορών"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sort
+msgid "Sort By"
+msgstr "Ταξινόμηση"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
+msgid "<i class=\"fa fa-fw fa-shopping-cart o_not-animable\" role=\"presentation\"/>\n                    <span class=\"o_label small ms-1\">Add to Cart</span>"
+msgstr "<i class=\"fa fa-fw fa-shopping-cart o_not-animable\" role=\"presentation\"/>\n                    <span class=\"o_label small ms-1\">Προσθήκη στο καλάθι</span>"

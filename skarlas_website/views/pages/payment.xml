@@ -1,0 +1,35 @@
+<odoo>
+    <record id="page_sk_payment" model="website.page">
+        <field name="name">Τρόποι Πληρωμής</field>
+        <field name="type">qweb</field>
+        <field name="url">/tropoi-pliromis</field>
+        <field name="is_published" eval="True"/>
+        <field name="key">skarlas_website.page_sk_payment</field>
+        <field name="arch" type="xml">
+            <t t-name="skarlas_website.page_sk_payment">
+                <t t-call="website.layout">
+                    <div id="wrap" class="oe_structure container py-5">
+<h1>Τρόποι Πληρωμής</h1>
+
+<h2>1. Κατάθεση σε τραπεζικό λογαριασμό</h2>
+<p>Δικαιούχος: <strong t-out="res_company.name"/>. Αναφέρετε τον αριθμό της παραγγελίας στην αιτιολογία.</p>
+<ul>
+    <li>Alpha Bank: GR6501402300230002002017461</li>
+    <li>Εθνική Τράπεζα: GR0201103980000039801047604</li>
+    <li>Πειραιώς: GR9601715120006512137891983</li>
+</ul>
+
+<h2>2. Χρεωστική ή πιστωτική κάρτα</h2>
+<p>Στο φυσικό κατάστημα ή, όπου προσφέρεται, ηλεκτρονικά κατά την ολοκλήρωση της παραγγελίας.</p>
+
+<h2>3. Μετρητά</h2>
+<p>Στο φυσικό κατάστημα, κατά την παραλαβή.</p>
+
+<h2>4. IRIS</h2>
+<p>Πληρωμή μέσω IRIS με QR code, σύμφωνα με τις οδηγίες που θα λάβετε με την παραγγελία σας.</p>
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+</odoo>

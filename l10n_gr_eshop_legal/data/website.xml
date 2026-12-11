@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Not noupdate: an upgrade puts these back on. -->
+
+    <!-- Checkout: «I agree to the terms» checkbox (core view, off by default). -->
+    <record id="website_sale.accept_terms_and_conditions" model="ir.ui.view">
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The core product page tells every shop's customers «30-day money-back
+         guarantee» and «Shipping: 2-3 Business Days»: a promise nobody wrote,
+         in English. Keep only the link to the terms. -->
+    <template id="product_terms_and_conditions_no_claims"
+              inherit_id="website_sale.product_terms_and_conditions"
+              name="Terms link without the default claims">
+        <xpath expr="//small" position="replace">
+            <small class="text-muted mb-0">
+                <a href="/terms" class="text-muted"><u>Όροι και Προϋποθέσεις</u></a>
+            </small>
+        </xpath>
+    </template>
+</odoo>
