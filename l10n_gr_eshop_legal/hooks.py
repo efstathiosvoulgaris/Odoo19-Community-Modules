@@ -99,7 +99,10 @@ def post_init_hook(env):
     env['ir.config_parameter'].sudo().set_param('account.use_invoice_terms', 'True')
     env['website'].search([]).write({'cookies_bar': True})
     for company in env['res.company'].search([]):
-        if not is_html_empty(company.invoice_terms_html):
+        # A new database carries Odoo's sample terms («...liability of Odoo S.A.»):
+        # that is no one's text, replace it. Terms the owner wrote are kept.
+        terms = company.invoice_terms_html
+        if not is_html_empty(terms) and 'Odoo S.A.' not in terms:
             continue
         text = TERMS.format(name=escape(company.name), seller=_seller(company))
         company.write({'terms_type': 'html', 'invoice_terms_html': text})

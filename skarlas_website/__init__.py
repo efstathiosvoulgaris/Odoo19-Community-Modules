@@ -1,6 +1,43 @@
+TRANSFER_MESSAGE = (
+    '<p>Κάντε κατάθεση του ποσού σε έναν από τους παρακάτω λογαριασμούς, με αιτιολογία τον αριθμό '
+    'της παραγγελίας. Η παραγγελία αποστέλλεται μόλις εισπραχθεί η πληρωμή.</p><ul>'
+    '<li>Alpha Bank: GR6501402300230002002017461</li>'
+    '<li>Εθνική Τράπεζα: GR0201103980000039801047604</li>'
+    '<li>Πειραιώς: GR9601715120006512137891983</li></ul>'
+)
+
+# (name, url, sequence, page xmlid or None)
+MENU = [
+    ('Αρχική', '/home-skarlas', 0, 'skarlas_website.page_sk_home'),
+    ('e-shop', '/shop', 1, None),
+    ('Υπηρεσίες', '/services', 2, 'skarlas_website.page_sk_services'),
+    ('Ψηφιακή Υπογραφή', '/psifiaki-ypografi', 3, 'skarlas_website.page_sk_digitalsignature'),
+    ('Επικοινωνία', '/epikoinonia', 4, 'skarlas_website.page_sk_contact'),
+]
+
+
 def post_init_hook(env):
-    """The site has its own contact page: drop the core «Contact us» menu item
-    (it redirects there anyway) and name the home item in Greek."""
-    env['website.menu'].search([('url', '=', '/contactus'), ('website_id', '!=', False)]).unlink()
-    env['website.menu'].search([('url', '=', '/home-skarlas'), ('website_id', '!=', False)]).with_context(
-        lang='el_GR').write({'name': 'Αρχική'})
+    """Set up a new database for this site: the main menu (without core's «Contact
+    us», which would duplicate our contact page) and bank transfer as a payment method."""
+    Menu = env['website.menu']
+    for website in env['website'].search([]):
+        Menu.search([('website_id', '=', website.id), ('url', '=', '/contactus')]).unlink()
+        for name, url, sequence, page_xmlid in MENU:
+            menu = Menu.search([('website_id', '=', website.id), ('url', '=', url)], limit=1)
+            if menu:
+                menu.with_context(lang='el_GR').write({'name': name, 'sequence': sequence})
+                continue
+            vals = {'name': name, 'url': url, 'sequence': sequence,
+                    'parent_id': website.menu_id.id, 'website_id': website.id}
+            if page_xmlid:
+                vals['page_id'] = env.ref(page_xmlid).id
+            Menu.with_context(lang='el_GR').create(vals)
+
+    transfer = env['payment.provider'].search([('custom_mode', '=', 'wire_transfer')], limit=1)
+    transfer.ensure_one()
+    bank = env['account.journal'].search(
+        [('type', '=', 'bank'), ('company_id', '=', transfer.company_id.id)], limit=1)
+    transfer.write({
+        'state': 'enabled', 'is_published': True,
+        'pending_msg': TRANSFER_MESSAGE, 'journal_id': bank.id,
+    })
