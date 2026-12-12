@@ -8,7 +8,7 @@
               name="Terms link without the default claims">
         <xpath expr="//small" position="replace">
             <small class="text-muted mb-0">
-                <a href="/terms" class="text-muted"><u>Όροι και Προϋποθέσεις</u></a>
+                Οι τιμές περιλαμβάνουν ΦΠΑ. <a href="/terms" class="text-muted"><u>Όροι και Προϋποθέσεις</u></a>
             </small>
         </xpath>
     </template>

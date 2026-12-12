@@ -94,7 +94,7 @@ def _seller(company):
     return Markup('<br/>').join(parts)
 
 
-def post_init_hook(env):
+def set_company_terms(env):
     """Turn on /terms with the generic text, for companies that have none yet."""
     env['ir.config_parameter'].sudo().set_param('account.use_invoice_terms', 'True')
     env['website'].search([]).write({'cookies_bar': True})
@@ -106,3 +106,105 @@ def post_init_hook(env):
             continue
         text = TERMS.format(name=escape(company.name), seller=_seller(company))
         company.write({'terms_type': 'html', 'invoice_terms_html': text})
+
+
+COOKIE_POLICY = """<t name="Cookie Policy" t-name="website.cookie_policy">
+<t t-call="website.layout">
+<div id="wrap" class="oe_structure">
+<section class="pt8 pb8"><div class="container">
+<h1 class="pt16 h2-fs">Πολιτική Cookies</h1>
+<p>Τα cookies είναι μικρά αρχεία κειμένου που αποθηκεύει ο browser σας όταν επισκέπτεστε τον ιστότοπο.
+Χρησιμοποιούμε μόνο τα απαραίτητα για τη λειτουργία του καταστήματος:</p>
+<ul>
+<li><strong>Συνεδρία (session)</strong>: σας κρατά συνδεδεμένους και θυμάται το καλάθι σας.</li>
+<li><strong>Γλώσσα</strong>: θυμάται τη γλώσσα που διαλέξατε.</li>
+<li><strong>Επιλογή cookies</strong>: θυμάται τι επιλέξατε στο μήνυμα για τα cookies.</li>
+</ul>
+<p>Δεν χρησιμοποιούμε cookies διαφήμισης ή παρακολούθησης. Αν στο μέλλον χρησιμοποιηθούν cookies
+στατιστικών ή διαφήμισης, θα ζητηθεί πρώτα η συγκατάθεσή σας.</p>
+<p>Μπορείτε να διαγράψετε ή να αποκλείσετε τα cookies από τις ρυθμίσεις του browser σας. Χωρίς τα
+απαραίτητα cookies το καλάθι και η σύνδεση δεν λειτουργούν. Περισσότερα για τα δεδομένα σας στην
+<a href="/politiki-aporritou">Πολιτική Απορρήτου</a>.</p>
+</div></section>
+</div>
+</t>
+</t>"""
+
+
+def set_cookie_policy(env):
+    """Core creates /cookie-policy as a long English page; replace its text with ours."""
+    pages = env['website.page'].with_context(active_test=False).search([('url', '=', '/cookie-policy')])
+    pages.view_id.write({'arch': COOKIE_POLICY})
+    pages.write({'name': 'Πολιτική Cookies'})
+
+
+# English phrase of the core sale emails -> Greek. Longer phrases first, so a short
+# phrase never cuts a longer one.
+MAIL_GREEK = {
+    'is pending. It will be confirmed when the payment is received.':
+        'είναι σε αναμονή. Θα επιβεβαιωθεί μόλις εισπραχθεί η πληρωμή.',
+    'Here are some additional documents that may interest you:':
+        'Ακολουθούν επιπλέον έγγραφα που μπορεί να σας ενδιαφέρουν:',
+    'Here is an additional document that may interest you:':
+        'Ακολουθεί ένα επιπλέον έγγραφο που μπορεί να σας ενδιαφέρει:',
+    'Your order will be confirmed once the payment is confirmed.':
+        'Η παραγγελία σας θα επιβεβαιωθεί μόλις επιβεβαιωθεί η πληρωμή.',
+    'Do not hesitate to contact us if you have any questions.':
+        'Για οποιαδήποτε απορία επικοινωνήστε μαζί μας.',
+    'Thank you for your trust!': 'Σας ευχαριστούμε για την εμπιστοσύνη σας!',
+    'Your payment reference is': 'Ο κωδικός πληρωμής σας είναι',
+    'will remain to be paid.': 'θα παραμείνει ανεξόφλητο.',
+    'remains to be paid.': 'παραμένει ανεξόφλητο.',
+    'Shipping Description:': 'Περιγραφή αποστολής:',
+    'A payment with reference': 'Η πληρωμή με κωδικό',
+    'Shipping Method:': 'Τρόπος αποστολής:',
+    'Payment Method:': 'Τρόπος πληρωμής:',
+    'Untaxed Amount:': 'Καθαρή αξία:',
+    'has been confirmed.': 'έχει επιβεβαιωθεί.',
+    'for your order': 'για την παραγγελία σας',
+    'amounting in': 'συνολικού ποσού',
+    'Once confirmed,': 'Μόλις επιβεβαιωθεί,',
+    'Pending Order': 'Παραγγελία σε αναμονή',
+    'Your order': 'Η παραγγελία σας',
+    'is pending.': 'είναι σε αναμονή.',
+    'Bill to:': 'Τιμολόγηση σε:',
+    'Ship to:': 'Αποστολή σε:',
+    'Subtotal:': 'Μερικό σύνολο:',
+    'Delivery:': 'Αποστολή:',
+    'Quantity': 'Ποσότητα',
+    'Products': 'Προϊόντα',
+    'Tax Excl.': 'Χωρίς ΦΠΑ',
+    'Tax Incl.': 'Με ΦΠΑ',
+    'amounting': 'ποσού',
+    '(Free)': '(Δωρεάν)',
+    'Taxes:': 'ΦΠΑ:',
+    'Total:': 'Σύνολο:',
+    'Hello,': 'Γεια σας,',
+    "or 'Order'": "or 'Παραγγελία'",
+    '(Ref ': '(Αρ. ',
+}
+
+# The customer gets the terms and the withdrawal information in both order emails
+# (a bank-transfer order only receives the payment-pending one).
+MAIL_TERMS = (
+    '<br/>Όροι Χρήσης και Πώλησης: <a t-att-href="object.get_base_url() + \'/terms\'">εδώ</a>. '
+    'Δικαίωμα υπαναχώρησης και έντυπο υπαναχώρησης: '
+    '<a t-att-href="object.get_base_url() + \'/epistrofes-akyrosi\'">εδώ</a>.<br/><br/>'
+)
+
+
+def set_sale_emails_greek(env):
+    """Order confirmation and payment emails in Greek; the confirmation links the terms."""
+    for xmlid in ('sale.mail_template_sale_confirmation', 'sale.mail_template_sale_payment_executed'):
+        template = env.ref(xmlid)
+        english = template.with_context(lang='en_US')
+        values = {}
+        for field in ('subject', 'body_html'):
+            text = english[field]
+            for phrase in sorted(MAIL_GREEK, key=len, reverse=True):
+                text = text.replace(phrase, MAIL_GREEK[phrase])
+            values[field] = text
+        greek_help = MAIL_GREEK['Do not hesitate to contact us if you have any questions.']
+        assert greek_help in values['body_html']
+        values['body_html'] = values['body_html'].replace(greek_help, MAIL_TERMS + greek_help, 1)
+        template.with_context(lang='el_GR').write(values)

@@ -170,3 +170,23 @@ msgstr "Πίσω στο καλάθι"
 #: model:website.checkout.step,back_button_label:website_sale.checkout_step_extra
 msgid "Back to extra info"
 msgstr "Πίσω στις επιπλέον πληροφορίες"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products
+msgid "All products"
+msgstr "Όλα τα προϊόντα"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products_categories_list
+msgid "<b>Categories</b>"
+msgstr "<b>Κατηγορίες</b>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.filter_products_price
+msgid "<b>Price Range</b>"
+msgstr "<b>Εύρος τιμής</b>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.payment_confirmation_status
+msgid "<b>Communication: </b>"
+msgstr "<b>Αιτιολογία: </b>"

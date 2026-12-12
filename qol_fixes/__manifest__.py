@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Odoo 19: Μικρές Διορθώσεις (QoL)',
-    'version': '1.8',
+    'version': '1.9',
     'category': 'Productivity',
     'summary': 'Small quality-of-life fixes for Odoo 19, always on',
     'description': (
@@ -24,7 +24,8 @@
         '* 1.7 — Product category linked to an eShop category: the product gets it automatically; '
         'actions to link by name (creating missing eShop categories) and to fill existing products.\n'
         '* 1.8 — Product page: the core «30-day money-back guarantee / Shipping 2-3 days» claims are '
-        'removed; only the link to the terms stays.'
+        'removed; only the link to the terms stays.\n'
+        '* 1.9 — That product-page fix moved to skarlas_website (all website changes live there).'
     ),
     'author': 'Efstathios Voulgaris',
     'publisher': 'Efstathios Voulgaris',
@@ -37,7 +38,6 @@
         'views/res_partner_views.xml',
         'views/product_template_views.xml',
         'views/product_category_views.xml',
-        'views/website_sale_product_views.xml',
         'data/ir_cron.xml',
     ],
     'assets': {

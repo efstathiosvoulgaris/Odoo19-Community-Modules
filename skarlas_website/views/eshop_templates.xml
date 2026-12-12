@@ -16,12 +16,20 @@
         <xpath expr="//div[@id='div_phone']/label" position="replace">
             <label class="col-form-label" for="o_phone">Κινητό τηλέφωνο</label>
         </xpath>
+        <!-- A VAT number makes the order an invoice; without one it is a retail receipt. -->
+        <xpath expr="//div[@id='company_name_div']/label" position="replace">
+            <label class="col-form-label fw-normal label-optional" for="o_company_name">Επωνυμία (για τιμολόγιο)</label>
+        </xpath>
+        <xpath expr="//div[@id='div_vat']/label" position="replace">
+            <label class="col-form-label fw-normal label-optional" for="o_vat">ΑΦΜ (για τιμολόγιο)</label>
+        </xpath>
         <xpath expr="//div[@id='div_vat']" position="after">
             <div id="div_doy" class="col-lg-6 mb-2">
                 <label class="col-form-label fw-normal label-optional" for="o_doy">Δ.Ο.Υ. (για τιμολόγιο)</label>
                 <input type="text" id="o_doy" name="doy" t-att-value="current_partner.doy"
                        t-att-readonly="'1' if (not is_commercial_address) else None" class="form-control"/>
             </div>
+            <small class="form-text text-muted col-12">Αν δεν συμπληρώσετε ΑΦΜ, θα εκδοθεί απόδειξη λιανικής. Για τιμολόγιο συμπληρώστε επωνυμία, ΑΦΜ και Δ.Ο.Υ.</small>
         </xpath>
     </template>
 
@@ -33,14 +41,6 @@
         </xpath>
     </template>
 
-    <!-- Core's /cookie-policy page is a long English text; the cookies section of our
-         Greek privacy page covers it. -->
-    <template id="cookies_bar_policy_link" inherit_id="website.cookies_bar" name="Cookie bar: Greek policy link">
-        <xpath expr="//a[@href='/cookie-policy']" position="attributes">
-            <attribute name="href">/politiki-aporritou</attribute>
-        </xpath>
-    </template>
-
     <!-- priority 20: after website.footer_copyright_company_name (15), which replaces the span. -->
     <template id="footer_legal_links" inherit_id="website.layout" priority="20"
               name="Footer legal links">
@@ -49,8 +49,14 @@
                 <a href="/terms">Όροι Χρήσης</a> ·
                 <a href="/politiki-aporritou">Πολιτική Απορρήτου</a> ·
                 <a href="/epistrofes-akyrosi">Επιστροφές</a> ·
-                <a href="/apostoli-paradosi">Αποστολή</a>
+                <a href="/apostoli-paradosi">Αποστολή</a> ·
+                <a href="/tropoi-pliromis">Τρόποι Πληρωμής</a> ·
+                <a href="/rma">Επισκευή και Εγγύηση</a>
             </span>
+            <!-- The seller's identity, read from the company, on every page. -->
+            <div class="small text-muted mt-1" id="footer_seller">
+                <t t-out="res_company.name"/><t t-if="res_company.street"> · <t t-out="res_company.street"/>, <t t-out="res_company.zip"/> <t t-out="res_company.city"/></t><t t-if="res_company.vat"> · ΑΦΜ: <t t-out="res_company.vat"/></t><t t-if="res_company.partner_id.doy"> · Δ.Ο.Υ. <t t-out="res_company.partner_id.doy"/></t><t t-if="res_company.company_registry"> · ΓΕΜΗ: <t t-out="res_company.company_registry"/></t><t t-if="res_company.phone"> · Τηλ. <t t-out="res_company.phone"/></t><t t-if="res_company.email"> · <t t-out="res_company.email"/></t>
+            </div>
         </xpath>
     </template>
 </odoo>

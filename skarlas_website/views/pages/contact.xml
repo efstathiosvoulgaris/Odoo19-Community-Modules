@@ -39,7 +39,7 @@
         </div>
         <div class="sk-card flex-grow-1">
           <h3 style="font-size:19px" class="mb-2">Διεύθυνση &amp; email</h3>
-          <div style="font-size:15px;color:#3D3A37">Γεωργαντά 22, Λιβαδειά 32131<br/>info@eskarlas.gr</div>
+          <div style="font-size:15px;color:#3D3A37">Γεωργαντά 22, Λιβαδειά 32131<br/><span t-out="res_company.email"/></div>
           <div class="sk-placeholder mt-3" style="aspect-ratio:16/7;border-radius:10px"><span>χάρτης google maps</span></div>
           <div class="d-flex gap-3 mt-3" style="font-weight:600;font-size:14px">
             <a href="https://www.facebook.com/eskarlas.gr/" style="color:#C8102E">Facebook</a>
@@ -53,13 +53,45 @@
         <div class="sk-band-dark p-4 h-100 d-flex flex-column" style="border-radius:16px">
           <h3 style="font-size:22px" class="mb-1">Στείλε μας μήνυμα</h3>
           <p style="color:#8A8580;font-size:14px">Απαντάμε συνήθως εντός μίας εργάσιμης ημέρας.</p>
-          <!-- Uses the built-in Odoo website form snippet; replace with s_website_form via editor if preferred -->
-          <form action="/website/form/mail.mail" method="post" class="d-flex flex-column gap-3 flex-grow-1 s_website_form" data-model_name="mail.mail">
-            <input type="text" name="name" placeholder="Ονοματεπώνυμο" class="form-control" style="background:#242220;border-color:#3D3A37;color:#fff"/>
-            <input type="text" name="email_from" placeholder="Email ή τηλέφωνο" class="form-control" style="background:#242220;border-color:#3D3A37;color:#fff"/>
-            <textarea name="description" rows="5" placeholder="Το μήνυμά σου — π.χ. συσκευή και πρόβλημα για service" class="form-control" style="background:#242220;border-color:#3D3A37;color:#fff"></textarea>
-            <button type="submit" class="btn btn-primary mt-auto">Αποστολή μηνύματος</button>
-          </form>
+          <section class="s_website_form flex-grow-1 d-flex flex-column" data-vcss="001">
+            <form action="/website/form/" method="post" enctype="multipart/form-data" class="o_mark_required d-flex flex-column flex-grow-1" data-mark="*" data-pre-fill="true" data-model_name="mail.mail" data-success-mode="redirect" data-success-page="/epikoinonia-efcharistoume">
+              <div class="s_website_form_rows row s_col_no_bgcolor">
+              <div data-name="Field" class="s_website_form_field s_website_form_dnone">
+                <input type="hidden" class="form-control s_website_form_input" name="email_to" t-att-value="res_company.email"/>
+                <input type="hidden" class="form-control s_website_form_input" name="subject" value="Μήνυμα από την ιστοσελίδα"/>
+              </div>
+              <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required" data-type="char">
+                <label class="col-form-label s_website_form_label" style="color:#8A8580;font-size:13px">
+                  <span class="s_website_form_label_content">Ονοματεπώνυμο</span>
+                </label>
+                <input type="text" class="form-control s_website_form_input" name="name" required="1" style="background:#242220;border-color:#3D3A37;color:#fff"/>
+              </div>
+              <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_model_required" data-type="email">
+                <label class="col-form-label s_website_form_label" style="color:#8A8580;font-size:13px">
+                  <span class="s_website_form_label_content">Email</span>
+                </label>
+                <input type="email" class="form-control s_website_form_input" name="email_from" required="1" data-fill-with="email" style="background:#242220;border-color:#3D3A37;color:#fff"/>
+              </div>
+              <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_custom" data-type="tel">
+                <label class="col-form-label s_website_form_label" style="color:#8A8580;font-size:13px">
+                  <span class="s_website_form_label_content">Τηλέφωνο (προαιρετικά)</span>
+                </label>
+                <input type="tel" class="form-control s_website_form_input" name="phone" data-fill-with="phone" style="background:#242220;border-color:#3D3A37;color:#fff"/>
+              </div>
+              <div data-name="Field" class="s_website_form_field mb-3 col-12 s_website_form_custom s_website_form_required" data-type="text">
+                <label class="col-form-label s_website_form_label" style="color:#8A8580;font-size:13px">
+                  <span class="s_website_form_label_content">Το μήνυμά σου — π.χ. συσκευή και πρόβλημα για service</span>
+                </label>
+                <textarea name="description" rows="4" required="1" class="form-control s_website_form_input" style="background:#242220;border-color:#3D3A37;color:#fff"></textarea>
+              </div>
+              <small class="mb-2" style="color:#8A8580">Τα στοιχεία σου χρησιμοποιούνται μόνο για να απαντήσουμε. Δες την <a href="/politiki-aporritou" style="color:#8A8580"><u>Πολιτική Απορρήτου</u></a>.</small>
+              <div class="mb-0 py-2 col-12 s_website_form_submit s_website_form_no_submit_label" data-name="Submit Button">
+                <span id="s_website_form_result"/>
+                <a href="#" role="button" class="btn btn-primary s_website_form_send w-100">Αποστολή μηνύματος</a>
+              </div>
+              </div>
+            </form>
+          </section>
         </div>
       </div>
     </div>
