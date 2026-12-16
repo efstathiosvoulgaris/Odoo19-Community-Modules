@@ -11,6 +11,7 @@ class ReportQlCard(models.AbstractModel):
 
     @api.model
     def _get_report_values(self, docids, data=None):
+        self.env['hr.employee'].browse(docids)._ql_check_manager()
         employees = self.env['hr.employee'].sudo().browse(docids)
         report = self.env['ir.actions.report']
         cards = [{

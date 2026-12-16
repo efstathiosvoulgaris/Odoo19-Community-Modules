@@ -10,7 +10,8 @@ _logger = logging.getLogger(__name__)
 
 def _safe_redirect(target):
     """Only same-site paths, never '//host', '/\\host' or 'http…'."""
-    if target and target.startswith('/') and not target.startswith('//') \
+    if target and target.isprintable() and ' ' not in target \
+            and target.startswith('/') and not target.startswith('//') \
             and '\\' not in target and not target.startswith('/ergani/'):
         return target
     return '/odoo'

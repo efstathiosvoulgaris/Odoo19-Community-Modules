@@ -1,6 +1,6 @@
 {
     'name': 'Courier Vouchers',
-    'version': '1.9',
+    'version': '1.10',
     'category': 'Inventory/Delivery',
     'summary': 'Courier vouchers from delivery orders or standalone',
     'description': (

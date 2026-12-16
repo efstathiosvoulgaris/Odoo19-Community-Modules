@@ -1,6 +1,9 @@
 from odoo import api, fields, models, _
-from odoo.exceptions import UserError
+from odoo.exceptions import AccessError, UserError
 from odoo.tools import is_html_empty
+
+PICKUP_EVIDENCE_FIELDS = {'pickup_signature', 'pickup_signed_at', 'pickup_request_id',
+                          'pickup_unsigned_reason'}
 
 
 class ServiceTicketLine(models.Model):
@@ -189,9 +192,17 @@ class ServiceTicket(models.Model):
         new_placeholder = _('New')
         for vals in vals_list:
             self._check_pickup_signed(vals)
+            self._check_pickup_evidence(vals)
             if vals.get('name', new_placeholder) == new_placeholder:
                 vals['name'] = self.env['ir.sequence'].next_by_code('service.ticket') or new_placeholder
         return super().create(vals_list)
+
+    def _check_pickup_evidence(self, vals):
+        """The signature evidence is written only by _mark_picked_up (which
+        skips write()); a plain write or create needs a Service Manager."""
+        if (PICKUP_EVIDENCE_FIELDS & vals.keys()
+                and not self.env.user.has_group('repair_shop_tickets.group_service_ticket_manager')):
+            raise AccessError(_('Τα στοιχεία υπογραφής παραλαβής δεν αλλάζουν χειροκίνητα.'))
 
     def _check_pickup_signed(self, vals):
         """With a signing device set, «Παραλήφθηκε» only through a signature or
@@ -203,6 +214,7 @@ class ServiceTicket(models.Model):
 
     def write(self, vals):
         self._check_pickup_signed(vals)
+        self._check_pickup_evidence(vals)
         return super().write(vals)
 
     def _mark_picked_up(self, **vals):

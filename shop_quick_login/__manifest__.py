@@ -1,6 +1,6 @@
 {
     'name': 'Γρήγορη σύνδεση (PIN / κάρτα QR) και αποσύνδεση αδράνειας',
-    'version': '1.2',
+    'version': '1.3',
     'category': 'Hidden/Tools',
     'summary': 'Quick login with card + PIN on enrolled shop PCs, and idle logout',
     'description': (

@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
 from odoo import Command, api, fields, models
+from odoo.exceptions import AccessError
+
+_SECRET_FIELDS = ('skroutz_feed_token', 'skroutz_api_token', 'skroutz_webhook_secret')
 
 
 class ResConfigSettings(models.TransientModel):
@@ -8,6 +11,7 @@ class ResConfigSettings(models.TransientModel):
     skroutz_feed_token = fields.Char(
         string='Feed Token',
         config_parameter='skroutz.feed_token',
+        groups='base.group_system',
         help='Optional secret token to protect the feed URL. '
              'Access: /skroutz/feed?token=YOUR_TOKEN',
     )
@@ -53,8 +57,19 @@ class ResConfigSettings(models.TransientModel):
     )
 
     @api.model
+    def default_get(self, fields_list):
+        res = super().default_get(fields_list)
+        if not self.env.is_admin():
+            for name in _SECRET_FIELDS:
+                res.pop(name, None)
+        return res
+
+    @api.model
     def get_values(self):
         res = super().get_values()
+        if not self.env.is_admin():
+            for name in _SECRET_FIELDS:
+                res.pop(name, None)
         ids = self.env['ir.config_parameter'].sudo().get_param('skroutz.markup_excluded_categ_ids', '')
         categs = self.env['product.category'].browse(int(i) for i in ids.split(',') if i).exists()
         res['skroutz_markup_excluded_categ_ids'] = [Command.set(categs.ids)]
@@ -71,11 +86,13 @@ class ResConfigSettings(models.TransientModel):
     skroutz_api_token = fields.Char(
         string='API Token',
         config_parameter='skroutz.api_token',
+        groups='base.group_system',
         help='Bearer token generated from your Skroutz merchant panel (Merchants > Services > Skroutz Marketplace).',
     )
     skroutz_webhook_secret = fields.Char(
         string='Webhook Secret',
         config_parameter='skroutz.webhook_secret',
+        groups='base.group_system',
         help='Required. Secret token embedded in the webhook URL: /skroutz/webhook/<secret>. '
              'Register the full URL (including the secret) in your Skroutz merchant panel. '
              'Skroutz does not sign webhook requests, so the URL token is the authentication. '
@@ -106,6 +123,8 @@ class ResConfigSettings(models.TransientModel):
                 rec.skroutz_feed_url = f"{base_url}/skroutz/feed"
 
     def action_preview_skroutz_feed(self):
+        if not self.env.is_admin():
+            raise AccessError('Only administrators can open the feed.')
         base_url = self._get_public_base_url()
         token = self.env['ir.config_parameter'].sudo().get_param('skroutz.feed_token', '')
         url = f"{base_url}/skroutz/feed"
@@ -114,6 +133,8 @@ class ResConfigSettings(models.TransientModel):
         return {'type': 'ir.actions.act_url', 'url': url, 'target': 'new'}
 
     def action_download_skroutz_feed(self):
+        if not self.env.is_admin():
+            raise AccessError('Only administrators can download the feed.')
         base_url = self._get_public_base_url()
         token = self.env['ir.config_parameter'].sudo().get_param('skroutz.feed_token', '')
         url = f"{base_url}/skroutz/feed?download=1"

@@ -1,6 +1,6 @@
 {
     'name': 'ΔΙΑΣ RF – Κωδικοί Πληρωμής',
-    'version': '1.0',
+    'version': '1.1',
     'category': 'Accounting/Accounting',
     'summary': 'Κωδικοί πληρωμής RF (ΔΙΑΣ DCT Creditor) και αυτόματη καταχώρηση πληρωμών',
     'description': (

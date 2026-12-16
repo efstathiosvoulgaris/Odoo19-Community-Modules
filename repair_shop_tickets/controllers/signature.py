@@ -44,7 +44,8 @@ class SignatureController(http.Controller):
     def pair(self, **kw):
         if not request.db:
             return self._reply({'error': 'unknown database'}, 400)
-        token = self._env()['service.signature.device']._pair(self._body().get('code'))
+        token = self._env()['service.signature.device']._pair(
+            self._body().get('code'), request.httprequest.remote_addr)
         if not token:
             return self._reply({'error': 'Λάθος ή ληγμένος κωδικός.'}, 403)
         return self._reply({'token': token})

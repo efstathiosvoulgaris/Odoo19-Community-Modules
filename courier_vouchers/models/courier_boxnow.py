@@ -235,6 +235,7 @@ class CourierAccount(models.Model):
 
     # ── lockers ──────────────────────────────────────────────────────────────
     def action_boxnow_sync_lockers(self):
+        self.check_access('write')
         self.ensure_one()
         data = self._boxnow_request('GET', '/destinations', params={'locationType': 'apm'},
                                     base=self._boxnow_location_base()).get('data') or []

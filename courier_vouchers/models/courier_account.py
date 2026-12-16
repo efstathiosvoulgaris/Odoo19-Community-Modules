@@ -62,6 +62,7 @@ class CourierAccount(models.Model):
     def action_test_connection(self):
         """Έλεγχος Σύνδεσης: read-only calls only — nothing is created at
         the courier. Raises with the courier's message on failure."""
+        self.check_access('write')
         self.ensure_one()
         message = self._courier_impl('test_connection')()
         return {
@@ -76,6 +77,7 @@ class CourierAccount(models.Model):
         After this the vouchers can no longer be cancelled or reprinted —
         ACS refuses both. Never run it while testing.
         """
+        self.check_access('write')
         self.ensure_one()
         today = fields.Date.context_today(self)
         vouchers = self.env['courier.voucher'].search([

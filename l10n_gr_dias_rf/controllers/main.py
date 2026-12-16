@@ -95,7 +95,7 @@ class DiasController(http.Controller):
             data = json.loads(body.decode('utf-8'))
             msg_type = data.get('msgType')
             payments = data.get('incomingPayments') or []
-            assert isinstance(payments, list)
+            assert isinstance(payments, list) and all(isinstance(p, dict) for p in payments)
         except Exception:  # noqa: BLE001
             return _deny()
         company = self._company(payments)

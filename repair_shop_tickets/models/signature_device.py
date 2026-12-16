@@ -7,6 +7,9 @@ from odoo import _, api, fields, models
 
 PAIR_MINUTES = 10
 PAIR_MAX_FAILURES = 5
+# ponytail: wrong guesses per source IP, in memory and per worker (5 workers
+# => up to 5x the limit); a restart clears it. Move to a table if that matters.
+_PAIR_FAILURES = {}  # ip -> [count, window_start]
 # No 0/O, 1/I: the code is read off a screen and typed on a phone.
 PAIR_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
 
@@ -71,20 +74,22 @@ class ServiceSignatureDevice(models.Model):
                     'paired_at': False, 'paired_by': False})
 
     @api.model
-    def _pair(self, code):
+    def _pair(self, code, ip):
         """Exchange a live pairing code for a new device token, or False.
-        Every wrong guess counts against all live codes; after
-        PAIR_MAX_FAILURES they are wiped and a manager has to issue a new one."""
-        live = self.sudo().search([('pair_until', '>', fields.Datetime.now()),
+        After PAIR_MAX_FAILURES wrong guesses from one IP, that IP is refused
+        for PAIR_MINUTES; other clients are not affected."""
+        now = fields.Datetime.now()
+        for k, (_count, start) in list(_PAIR_FAILURES.items()):
+            if now - start > timedelta(minutes=PAIR_MINUTES):
+                del _PAIR_FAILURES[k]
+        if _PAIR_FAILURES.get(ip, [0])[0] >= PAIR_MAX_FAILURES:
+            return False
+        live = self.sudo().search([('pair_until', '>', now),
                                    ('pair_code_hash', '!=', False)])
         wanted = token_hash((code or '').strip().upper())
         device = live.filtered(lambda d: hmac.compare_digest(d.pair_code_hash, wanted))[:1]
         if not device:
-            for d in live:
-                failures = d.pair_failures + 1
-                d.write({'pair_failures': failures} if failures < PAIR_MAX_FAILURES
-                        else {'pair_failures': failures, 'pair_code_hash': False,
-                              'pair_until': False})
+            _PAIR_FAILURES.setdefault(ip, [0, now])[0] += 1
             return False
         token = secrets.token_urlsafe(32)
         device.write({

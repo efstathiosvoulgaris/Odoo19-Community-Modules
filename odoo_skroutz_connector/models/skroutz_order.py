@@ -192,12 +192,14 @@ class SkroutzOrder(models.Model):
 
     def action_sync_from_skroutz(self):
         """Re-fetch this order from the Skroutz API."""
+        self.check_access('write')
         self.ensure_one()
         client = self._get_api_client()
         data = client.get_order(self.code)
         self._apply_skroutz_data(data.get('order', {}))
 
     def action_accept(self):
+        self.check_access('write')
         self.ensure_one()
         if self.state != 'open':
             raise UserError('Only open orders can be accepted.')
@@ -242,6 +244,7 @@ class SkroutzOrder(models.Model):
         }
 
     def action_ship(self):
+        self.check_access('write')
         self.ensure_one()
         if self.state != 'accepted':
             raise UserError('Only accepted orders can be marked as dispatched.')

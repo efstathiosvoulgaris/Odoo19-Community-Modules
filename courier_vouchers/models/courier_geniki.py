@@ -168,7 +168,8 @@ class CourierAccount(models.Model):
                     ('authKey', key), *[('voucherNumbers', v) for v in vouchers.mapped('name')],
                     ('format', 'Flyer'), ('extraInfoFormat', 'None')])
             except requests.RequestException as e:
-                raise UserError(_('Η Γενική δεν απαντά: %s', e)) from e
+                # The exception text contains the URL with the authKey.
+                raise UserError(_('Η Γενική δεν απαντά.')) from e
             if resp.content[:4] == b'%PDF':
                 return resp.content
             text = resp.text.strip()

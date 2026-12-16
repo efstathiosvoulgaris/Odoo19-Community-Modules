@@ -1,6 +1,9 @@
 import base64
 
-from odoo import api, models
+from odoo import _, api, models
+from odoo.exceptions import AccessError
+
+from .ergani_status import _is_manager
 
 
 class ReportErganiCard(models.AbstractModel):
@@ -11,6 +14,9 @@ class ReportErganiCard(models.AbstractModel):
 
     @api.model
     def _get_report_values(self, docids, data=None):
+        # Core /report/<...>/<ids> checks neither the action's groups nor the ids.
+        if not _is_manager(self.env):
+            raise AccessError(_('Μόνο για τον υπεύθυνο.'))
         employees = self.env['hr.employee'].sudo().browse(docids)
         report = self.env['ir.actions.report']
         cards = [{
