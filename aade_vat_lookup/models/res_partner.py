@@ -7,7 +7,7 @@ import requests
 from lxml import etree
 
 from odoo import _, api, fields, models
-from odoo.exceptions import UserError
+from odoo.exceptions import AccessError, UserError
 
 _logger = logging.getLogger(__name__)
 
@@ -107,6 +107,8 @@ class ResPartner(models.Model):
         εφαρμόζονται client-side ώστε να δουλεύει και σε νέες
         (μη αποθηκευμένες) επαφές χωρίς απαιτούμενο όνομα.
         """
+        if not self.env.user.has_group('base.group_user'):
+            raise AccessError(_("Δεν έχετε δικαίωμα αναζήτησης στοιχείων ΑΑΔΕ."))
         existing = existing or {}
         company = self.env.company
         # The credentials are admin-only fields; any user may run the lookup.

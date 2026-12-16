@@ -1,6 +1,6 @@
 {
     'name': 'ΕΡΓΑΝΗ — Ψηφιακή Κάρτα Εργασίας',
-    'version': '2.6',
+    'version': '2.7',
     'category': 'Human Resources',
     'summary': 'ΕΡΓΑΝΗ ΙΙ work card: QR gate at Odoo login, «Αποχώρηση», WRKCardSE sender',
     'description': (

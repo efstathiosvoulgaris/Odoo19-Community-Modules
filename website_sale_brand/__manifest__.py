@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Website Sale Brands',
-    'version': '1.0',
+    'version': '1.1',
     'category': 'Website/eCommerce',
     'summary': 'Adds Brands to products with image, website page, shop filter and import support',
     'description': 'Initial public release.\n\nChangelog\n---------\n* 1.0 — Initial public release.',
@@ -16,6 +16,7 @@
     ],
     'data': [
         'security/ir.model.access.csv',
+        'security/product_brand_rules.xml',
         'views/product_brand_views.xml',
         'views/product_template_views.xml',
         'views/website_sale_brand_templates.xml',

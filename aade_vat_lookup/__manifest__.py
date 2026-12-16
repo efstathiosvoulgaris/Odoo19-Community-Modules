@@ -46,7 +46,7 @@ Changelog
   SOAP envelope· ένας χαρακτήρας `&` στον κωδικό TaxisNet χαλούσε το αίτημα.
 * 1.0 — Initial public release.
 """,
-    "version": "1.2",
+    "version": "1.3",
     "author": "Efstathios Voulgaris",
     "publisher": "Efstathios Voulgaris",
     "category": "Localization/Greece",

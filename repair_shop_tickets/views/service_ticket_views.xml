@@ -107,6 +107,7 @@
                         <group>
                             <field name="partner_id"/>
                             <field name="mobile"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
                         </group>
                         <group>
                             <field name="brand_id"/>

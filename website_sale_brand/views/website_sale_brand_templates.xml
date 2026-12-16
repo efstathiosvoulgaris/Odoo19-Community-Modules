@@ -98,7 +98,7 @@
         inherit_id="website_sale.product_title"
     >
         <h1 t-field="product.name" position="before">
-            <t t-if="product.brand_id">
+            <t t-if="product.brand_id and product.brand_id.sudo().website_published">
                 <a
                     t-attf-href="/shop?brands=#{product.brand_id.id}"
                     class="d-inline-flex align-items-center gap-2 text-decoration-none mb-2"
@@ -131,7 +131,7 @@
         active="True"
     >
         <xpath expr="//h2[contains(@class,'o_wsale_products_item_title')]" position="after">
-            <t t-if="product.brand_id">
+            <t t-if="product.brand_id and product.brand_id.sudo().website_published">
                 <div class="o_wsale_brand_tile mb-1">
                     <small class="text-muted" t-field="product.brand_id.name"/>
                 </div>

@@ -3,7 +3,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from odoo import _, api, fields, models
-from odoo.exceptions import UserError
+from odoo.exceptions import AccessError, UserError
 
 from ..lib import pno
 
@@ -193,6 +193,8 @@ class DiasImportWizard(models.TransientModel):
         self.ensure_one()
         if not self.env.user.has_group('account.group_account_manager'):
             raise UserError(_('Μόνο ο υπεύθυνος λογιστηρίου.'))
+        if self.company_id not in self.env.companies:
+            raise AccessError(_('Η εταιρεία δεν είναι μεταξύ των ενεργών σας.'))
         if self.env['dias.file'].sudo().search_count([
                 ('name', '=', self.filename or ''), ('company_id', '=', self.company_id.id)]):
             raise UserError(_('Το αρχείο %s έχει ήδη εισαχθεί.', self.filename))

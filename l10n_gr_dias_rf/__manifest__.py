@@ -1,6 +1,6 @@
 {
     'name': 'ΔΙΑΣ RF – Κωδικοί Πληρωμής',
-    'version': '1.1',
+    'version': '1.2',
     'category': 'Accounting/Accounting',
     'summary': 'Κωδικοί πληρωμής RF (ΔΙΑΣ DCT Creditor) και αυτόματη καταχώρηση πληρωμών',
     'description': (
@@ -17,6 +17,7 @@
     'external_dependencies': {'python': ['passlib', 'requests']},
     'data': [
         'security/ir.model.access.csv',
+        'security/dias_rules.xml',
         'data/ir_cron.xml',
         'views/dias_views.xml',
         'views/document_views.xml',

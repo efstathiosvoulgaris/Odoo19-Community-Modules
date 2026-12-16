@@ -82,11 +82,13 @@ class ServiceSignatureRequest(models.Model):
         return True
 
     def action_cancel(self):
+        self.ticket_id.check_access('write')
         self.sudo().filtered(lambda r: r.state == 'pending').write({'state': 'cancelled'})
         return True
 
     def read_status(self):
         """For the waiting dialog on the PC."""
+        self.ticket_id.check_access('read')
         self.ensure_one()
         self._expire_stale()
         me = self.sudo()

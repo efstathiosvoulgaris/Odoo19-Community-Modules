@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 from psycopg2 import errors as pg_errors
 
 from odoo import _, api, fields, models
-from odoo.exceptions import UserError
+from odoo.exceptions import AccessError, UserError
 
 from ..lib import rf
 
@@ -355,6 +355,8 @@ class DiasPayment(models.Model):
     def _dias_check_manager(self):
         if not self.env.user.has_group(MANAGER):
             raise UserError(_('Μόνο ο υπεύθυνος λογιστηρίου.'))
+        if not self.sudo().company_id <= self.env.companies:  # οι action_* τρέχουν με sudo
+            raise AccessError(_('Η πληρωμή ανήκει σε εταιρεία εκτός των ενεργών σας.'))
 
     def action_retry(self):
         """Σφάλμα (π.χ. έλειπε ρύθμιση): ξανά «Προς καταχώρηση»."""

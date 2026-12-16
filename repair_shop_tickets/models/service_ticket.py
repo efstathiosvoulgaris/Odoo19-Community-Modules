@@ -38,6 +38,8 @@ class ServiceTicket(models.Model):
     name = fields.Char(string='Ticket Reference', required=True, copy=False, readonly=True,
                        index=True, default=lambda self: _('New'))
 
+    company_id = fields.Many2one('res.company', required=True, index=True,
+                                 default=lambda self: self.env.company)
     partner_id = fields.Many2one('res.partner', string='Customer')
     mobile = fields.Char(related='partner_id.kinito', string='Κινητό', readonly=True)
 
@@ -209,10 +211,18 @@ class ServiceTicket(models.Model):
         the manager's fallback (_mark_picked_up) — not a kanban drag, a list
         edit, an import or an RPC, for admin neither. Without one the shop
         works as before 1.9."""
-        if vals.get('state') == 'picked_up' and self.env.company.sudo().repair_signature_device_id:
+        if vals.get('state') != 'picked_up':
+            return
+        company = (self.env['res.company'].browse(vals['company_id']) if vals.get('company_id')
+                   else self.company_id or self.env.company)
+        if any(c.sudo().repair_signature_device_id for c in company):
             raise UserError(_('Η παραλαβή ολοκληρώνεται μόνο με υπογραφή πελάτη.'))
 
     def write(self, vals):
+        # Moving a ticket to a company without a signing device would skip the signature.
+        if 'company_id' in vals and not self.env.user.has_group(
+                'repair_shop_tickets.group_service_ticket_manager'):
+            raise AccessError(_('Μόνο ο υπεύθυνος αλλάζει την εταιρεία του δελτίου.'))
         self._check_pickup_signed(vals)
         self._check_pickup_evidence(vals)
         return super().write(vals)
@@ -369,7 +379,7 @@ class ServiceTicket(models.Model):
         self.ensure_one()
         if self.state != 'resolved':
             raise UserError(_('Παραλαβή γίνεται μόνο για δελτίο σε «Επιλύθηκε».'))
-        device = self.env.company.sudo().repair_signature_device_id
+        device = self.company_id.sudo().repair_signature_device_id
         if not device:
             # No phone configured (yet): pickup without a signature, as before 1.9.
             return self._mark_picked_up()

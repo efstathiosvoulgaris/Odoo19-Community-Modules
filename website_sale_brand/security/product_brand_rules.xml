@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Unpublished brands are hidden from the public and portal users. -->
+    <record id="product_brand_rule_public_published" model="ir.rule">
+        <field name="name">Μάρκες: μόνο δημοσιευμένες για public/portal</field>
+        <field name="model_id" ref="model_product_brand"/>
+        <field name="domain_force">[('website_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+        <field name="perm_read" eval="True"/>
+        <field name="perm_write" eval="False"/>
+        <field name="perm_create" eval="False"/>
+        <field name="perm_unlink" eval="False"/>
+    </record>
+</odoo>
