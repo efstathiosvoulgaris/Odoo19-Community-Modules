@@ -29,6 +29,12 @@
                 <input type="text" id="o_doy" name="doy" t-att-value="current_partner.doy"
                        t-att-readonly="'1' if (not is_commercial_address) else None" class="form-control"/>
             </div>
+            <div t-if="is_commercial_address and request.cart and website._aade_checkout_ready()"
+                 class="o_aade_checkout col-12 mb-2">
+                <button type="button" class="o_aade_lookup_btn btn btn-outline-primary btn-sm">Συμπλήρωση από ΑΑΔΕ</button>
+                <span class="o_aade_message small ms-2"/>
+                <div class="o_aade_turnstile"/>
+            </div>
             <small class="form-text text-muted col-12">Αν δεν συμπληρώσετε ΑΦΜ, θα εκδοθεί απόδειξη λιανικής. Για τιμολόγιο συμπληρώστε επωνυμία, ΑΦΜ και Δ.Ο.Υ.</small>
         </xpath>
     </template>

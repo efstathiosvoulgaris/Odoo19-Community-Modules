@@ -109,8 +109,13 @@ class ResPartner(models.Model):
         """
         if not self.env.user.has_group('base.group_user'):
             raise AccessError(_("Δεν έχετε δικαίωμα αναζήτησης στοιχείων ΑΑΔΕ."))
+        return self._aade_fetch(self.env.company, vat, existing)
+
+    @api.model
+    def _aade_fetch(self, company, vat, existing=None):
+        """The AADE call itself, with the company's credentials. No access check:
+        callers decide who may look up."""
         existing = existing or {}
-        company = self.env.company
         # The credentials are admin-only fields; any user may run the lookup.
         creds = company.sudo()
         username = (creds.aade_username or "").strip()

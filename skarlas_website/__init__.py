@@ -1,3 +1,4 @@
+from . import controllers
 from . import models
 from .terms import set_company_terms, set_cookie_policy, set_sale_emails_greek
 

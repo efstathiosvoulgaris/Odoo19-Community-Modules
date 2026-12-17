@@ -2,10 +2,11 @@
     'name': 'SKARLAS Website',
     'summary': 'Website design for eskarlas.gr',
     'category': 'Website',
-    'version': '19.0.2.1.0',
+    'version': '19.0.2.2.0',
     'author': 'eskarlas.gr',
     'license': 'LGPL-3',
-    'depends': ['website_sale', 'account', 'l10n_gr_partner', 'l10n_gr_provider_base'],
+    'depends': ['website_sale', 'account', 'l10n_gr_partner', 'l10n_gr_provider_base',
+                'aade_vat_lookup', 'website_cf_turnstile'],
     'post_init_hook': 'post_init_hook',
     'data': [
         'views/product_terms.xml',
@@ -27,6 +28,7 @@
         ],
         'web.assets_frontend': [
             'skarlas_website/static/src/scss/theme.scss',
+            'skarlas_website/static/src/js/aade_checkout.js',
         ],
     },
 }
