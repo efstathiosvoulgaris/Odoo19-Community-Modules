@@ -31,7 +31,6 @@ class ServiceSignatureDevice(models.Model):
     paired = fields.Boolean(string='Συνδεδεμένη', compute='_compute_paired')
     pair_code_hash = fields.Char(readonly=True, copy=False)
     pair_until = fields.Datetime(readonly=True, copy=False)
-    pair_failures = fields.Integer(readonly=True, copy=False)
     pair_requested_by = fields.Many2one('res.users', readonly=True, copy=False)
     paired_at = fields.Datetime(string='Σύζευξη', readonly=True, copy=False)
     paired_by = fields.Many2one('res.users', string='Σύζευξη από', readonly=True, copy=False)
@@ -53,7 +52,6 @@ class ServiceSignatureDevice(models.Model):
         self.write({
             'pair_code_hash': token_hash(code),
             'pair_until': fields.Datetime.now() + timedelta(minutes=PAIR_MINUTES),
-            'pair_failures': 0,
             'pair_requested_by': self.env.user.id,
         })
         return {
@@ -96,7 +94,6 @@ class ServiceSignatureDevice(models.Model):
             'token_hash': token_hash(token),
             'pair_code_hash': False,
             'pair_until': False,
-            'pair_failures': 0,
             'paired_at': fields.Datetime.now(),
             'paired_by': device.pair_requested_by.id,
         })
